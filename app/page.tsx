@@ -114,9 +114,14 @@ const facts = [
 const NODE_STEP_S = 1.2;
 
 export default function Home() {
-  const latestPosts = [...blogPosts]
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-    .slice(0, 3);
+  // Guides closest to page one in Search Console get a permanent homepage link; the rest of the slots show the newest posts.
+  const featuredSlugs = ["penetration-testing-vs-vulnerability-scanning", "dubai-uae-cybersecurity-compliance-guide"];
+  const latestPosts = [
+    ...featuredSlugs.flatMap((slug) => blogPosts.filter((p) => p.slug === slug)),
+    ...[...blogPosts]
+      .filter((p) => !featuredSlugs.includes(p.slug))
+      .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
+  ].slice(0, 3);
 
   return (
     <>
