@@ -34,6 +34,9 @@ const nextConfig: NextConfig = {
     return [
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/service-details.html", destination: "/services", permanent: true },
+      // Common feed paths readers and aggregators guess
+      { source: "/rss.xml", destination: "/feed.xml", permanent: true },
+      { source: "/blogs/feed", destination: "/feed.xml", permanent: true },
       // Staff augmentation pages retired
       { source: "/hire", destination: "/services", permanent: true },
       { source: "/hire/:path*", destination: "/services", permanent: true },

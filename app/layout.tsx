@@ -197,6 +197,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="bg-bg" suppressHydrationWarning>
+      <head>
+        <link rel="alternate" type="application/rss+xml" title="EclipticLink Security Insights" href="/feed.xml" />
+      </head>
       <body
         className={`${fontSans.variable} ${fontMono.variable} font-sans antialiased`}
         suppressHydrationWarning

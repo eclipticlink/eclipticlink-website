@@ -106,6 +106,13 @@ export default function BlogsPage() {
               </li>
             ))}
           </ul>
+
+          <p className="mt-10 text-center font-mono text-xs text-subtle">
+            Follow new articles in your reader:{" "}
+            <a href="/feed.xml" className="text-accent underline-offset-4 hover:underline">
+              RSS feed
+            </a>
+          </p>
         </div>
       </section>
 
