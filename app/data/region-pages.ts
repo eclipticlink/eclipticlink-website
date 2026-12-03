@@ -104,7 +104,7 @@ export const regionPages: RegionPage[] = [
       },
       {
         q: "Do we need a data protection officer in the UAE?",
-        a: "Sometimes. The UAE PDPL and the DIFC and ADGM laws require a data protection officer in certain cases, typically high-risk or large-scale processing of sensitive data. We help you work out whether you need one and what the role should cover.",
+        a: "Sometimes. The UAE PDPL and the DIFC and ADGM laws require a data protection officer in certain cases, typically high-risk or large-scale processing of sensitive data. We help you work out whether you need one, and we can act as your outsourced DPO through our DPO as a service.",
       },
       {
         q: "What counts as personal data under the UAE PDPL?",
@@ -1816,6 +1816,178 @@ export const regionPages: RegionPage[] = [
       "is MDR worth it",
     ],
     updatedAt: "2026-11-27",
+  },
+  {
+    region: "uae",
+    slug: "dpo-as-a-service-pdpl-compliance",
+    serviceId: "compliance-grc",
+    seoTitle: "DPO as a Service & PDPL Compliance in the UAE",
+    metaDescription: "Outsourced data protection officer (DPO) and UAE PDPL compliance services in Dubai: when a DPO is required, what the role covers, and a practical PDPL program.",
+    h1: "DPO as a service and PDPL compliance in the UAE",
+    eyebrow: "DPO as a service · UAE",
+    intro: "A data protection officer who knows UAE law, without hiring one full time. We act as your outsourced DPO and run your PDPL, DIFC or ADGM compliance program alongside your team.",
+    answer: "DPO as a service means an outside specialist acts as your company's data protection officer: advising on the UAE PDPL or the DIFC and ADGM laws, keeping your records of processing, handling data subject requests, reviewing new projects for privacy risk and acting as the contact point for regulators. It suits companies that need a DPO, or DPO-level expertise, but not a full-time hire.",
+    sections: [
+      {
+        title: "When does a UAE company need a DPO?",
+        table: {
+          headers: [
+            "Jurisdiction",
+            "When a DPO is required, in summary",
+          ],
+          rows: [
+            [
+              "Mainland UAE and most free zones (PDPL)",
+              "Processing that poses a high risk to privacy, for example because of new technology or volume; systematic, comprehensive evaluation of sensitive personal data such as profiling; or large volumes of sensitive personal data",
+            ],
+            [
+              "DIFC (Data Protection Law 2020)",
+              "DIFC bodies, and controllers or processors carrying out high-risk processing on a systematic or regular basis, with further DIFC rules on where the DPO is based and on regular reporting",
+            ],
+            [
+              "ADGM (Data Protection Regulations 2021)",
+              "Public authorities, organizations whose core activities involve large-scale regular and systematic monitoring, and large-scale processing of special categories of data",
+            ],
+          ],
+        },
+        after: [
+          "Even where a DPO isn't mandatory, many companies appoint one, or an outsourced equivalent, because enterprise clients, investors and regulators expect someone to be accountable for personal data. The PDPL allows the DPO to be an employee or an appointed outside party.",
+        ],
+      },
+      {
+        title: "What an outsourced DPO does for you",
+        items: [
+          "<strong>Advises</strong> leadership and teams on PDPL, DIFC or ADGM obligations as questions come up.",
+          "<strong>Maintains your records of processing:</strong> what personal data you hold, why, where it goes and how long you keep it.",
+          "<strong>Handles data subject requests</strong> for access, correction, deletion and objection, within the legal deadlines.",
+          "<strong>Reviews new projects</strong> such as new apps, AI features, vendors and marketing campaigns, and runs impact assessments for high-risk processing.",
+          "<strong>Leads breach response</strong> on the privacy side: deciding whether a breach must be reported and notifying the regulator and affected people.",
+          "<strong>Acts as the contact point</strong> for the data protection regulator and for privacy questions from customers.",
+          "<strong>Reports</strong> to management on privacy risks and compliance progress.",
+        ],
+      },
+      {
+        title: "Outsourced DPO or in-house hire?",
+        table: {
+          headers: [
+            "",
+            "In-house DPO",
+            "DPO as a service",
+          ],
+          rows: [
+            [
+              "Cost",
+              "A full-time senior salary",
+              "A monthly fee scoped to your size and risk",
+            ],
+            [
+              "Expertise",
+              "One person's experience",
+              "A team covering legal, security and technical questions",
+            ],
+            [
+              "Independence",
+              "Can conflict with other roles in the company",
+              "Independent by design",
+            ],
+            [
+              "Cover",
+              "Gaps during leave and turnover",
+              "Continuous cover",
+            ],
+            [
+              "Best for",
+              "Large organizations with heavy, constant privacy work",
+              "SMEs, scale-ups and regional offices of international groups",
+            ],
+          ],
+        },
+      },
+      {
+        title: "Avoid a conflicted DPO",
+        paragraphs: [
+          "A common shortcut is to give the DPO role to the CTO, head of IT or head of marketing. Those people decide why and how personal data is used, which makes it hard for them to challenge those decisions independently. The DPO should be able to raise concerns directly with senior management without a conflict of interest, which is one reason many companies outsource the role.",
+        ],
+      },
+      {
+        title: "A practical PDPL compliance program",
+        items: [
+          "<strong>Map your data:</strong> systems, data categories, purposes, recipients and retention.",
+          "<strong>Confirm a lawful basis</strong> for each purpose, and fix consent where you rely on it.",
+          "<strong>Update privacy notices</strong> on websites, apps, forms and employee documents.",
+          "<strong>Set up a data subject request process</strong> with templates, identity checks and deadlines.",
+          "<strong>Review processors and transfers:</strong> contracts with vendors, and safeguards for data sent outside the UAE.",
+          "<strong>Prepare for breaches:</strong> a playbook for deciding whether, when and how to notify.",
+          "<strong>Train staff</strong> who handle personal data, starting with HR, sales, marketing and support.",
+          "<strong>Review regularly</strong>, because systems, vendors and the regulations themselves change.",
+        ],
+      },
+      {
+        title: "Keep an eye on what's changing",
+        paragraphs: [
+          "As of late 2026, the PDPL's Executive Regulations, which set details such as notification timelines, had not been published, and the UAE announced in June 2026 a new Artificial Intelligence and Data Authority that absorbs the UAE Data Office. An outsourced DPO tracks these changes for you and adjusts your program when the details are confirmed, instead of you finding out from a client questionnaire.",
+        ],
+      },
+    ],
+    steps: [
+      {
+        title: "Assess",
+        body: "Which laws apply, whether you need a DPO, and where your biggest gaps are.",
+      },
+      {
+        title: "Appoint",
+        body: "We take on the DPO role, or support your internal DPO.",
+      },
+      {
+        title: "Build",
+        body: "Records of processing, notices, request handling and vendor terms.",
+      },
+      {
+        title: "Run",
+        body: "Ongoing advice, request handling, project reviews and regular reporting.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a DPO mandatory in the UAE?",
+        a: "Not for every company. Under the PDPL a DPO is required for high-risk processing, systematic evaluation of sensitive personal data and large volumes of sensitive data. DIFC and ADGM have their own tests. We assess your situation and tell you whether you need one, and what to do if you don't.",
+      },
+      {
+        q: "Can the DPO be based outside the UAE?",
+        a: "Under the federal PDPL, the DPO can be inside or outside the UAE. DIFC has stricter rules on where the DPO is based, so DIFC companies should check before appointing someone abroad.",
+      },
+      {
+        q: "Does the PDPL apply to free zone companies?",
+        a: "Yes for most free zones. The financial free zones, DIFC and ADGM, have their own data protection laws instead. Some data covered by specific laws, such as certain health and banking data, also has its own rules.",
+      },
+      {
+        q: "What does a UAE PDPL consultant do?",
+        a: "A PDPL consultant assesses how your company collects and uses personal data, finds the gaps against the law and helps you fix them: data mapping, privacy notices, consent, request handling, vendor contracts and breach procedures. DPO as a service adds ongoing ownership after the initial project.",
+      },
+      {
+        q: "How is DPO as a service priced?",
+        a: "It depends on how much personal data you process, how sensitive it is, how many systems and vendors are involved and how many requests you receive. We scope it after a short call; the free 30-minute assessment is the place to start.",
+      },
+      {
+        q: "How do we get started?",
+        a: "Book a free 30-minute assessment. We'll look at where you stand and outline a practical plan, whether or not you work with us afterwards.",
+      },
+    ],
+    guides: [
+      "dubai-uae-cybersecurity-compliance-guide",
+      "third-party-risk-management-guide",
+    ],
+    keywords: [
+      "DPO as a service UAE",
+      "outsourced DPO Dubai",
+      "data protection officer UAE",
+      "UAE PDPL consultant Dubai",
+      "UAE PDPL compliance services",
+      "PDPL compliance UAE",
+      "DIFC DPO",
+      "ADGM DPO",
+    ],
+    updatedAt: "2026-12-03",
   },
 ];
 
