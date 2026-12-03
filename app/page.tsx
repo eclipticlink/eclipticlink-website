@@ -23,9 +23,9 @@ import { BASE_OG, SITE_URL } from "./lib/config";
 import { faqJsonLd } from "./lib/seo";
 import { services } from "./services/data";
 
-const TITLE = "EclipticLink | AI-Powered Cybersecurity Services";
+const TITLE = "EclipticLink: AI-Powered Cybersecurity, MDR & Pentesting";
 const DESCRIPTION =
-  "AI-powered cybersecurity for growing companies: MDR and SOC, penetration testing, AI and LLM security, cloud security, and SOC 2 / ISO 27001 compliance.";
+  "Cybersecurity that AI speeds up and experts verify: 24/7 MDR and SOC, penetration testing, AI security and SOC 2 / ISO 27001. Book a free 30-min assessment.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

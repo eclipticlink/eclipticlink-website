@@ -133,6 +133,108 @@ export const regionPages: RegionPage[] = [
   },
   {
     region: "uae",
+    slug: "external-attack-surface-management",
+    serviceId: "vulnerability-management",
+    seoTitle: "External Attack Surface Management in Dubai & the UAE",
+    metaDescription:
+      "External attack surface management (EASM) for UAE companies: find forgotten domains, exposed cloud services and risky logins before attackers do. Free assessment.",
+    h1: "External attack surface management (EASM) in the UAE",
+    eyebrow: "Attack surface · UAE",
+    intro:
+      "Most breaches start with something exposed to the internet that nobody was watching: an old subdomain, a test server, an open storage bucket or a login page without MFA. We find what you expose, tell you which exposures matter, and help you close them.",
+    answer:
+      "External attack surface management (EASM) is the continuous discovery and monitoring of everything your company exposes to the internet, such as domains, subdomains, IP addresses, cloud services, certificates, APIs and login pages, so you can find and fix risky exposures before attackers use them. External attack surface monitoring is the ongoing part: alerting you when something new or vulnerable appears.",
+    sections: [
+      {
+        title: "What EASM finds",
+        items: [
+          "<strong>Forgotten assets:</strong> old marketing sites, staging and test servers, and subdomains left pointing at services you no longer use.",
+          "<strong>Exposed cloud services:</strong> public storage buckets, open databases, and admin consoles reachable from the internet.",
+          "<strong>Weak entry points:</strong> VPN, email and remote-access logins without multi-factor authentication, and outdated software with known vulnerabilities.",
+          "<strong>Certificate and DNS problems:</strong> expiring or misissued certificates, and DNS records that allow subdomain takeover.",
+          "<strong>Shadow IT:</strong> SaaS tools and cloud accounts set up by teams outside IT, often holding company or customer data.",
+          "<strong>Leaked information:</strong> exposed API keys and credentials in public code repositories.",
+        ],
+      },
+      {
+        title: "EASM vs vulnerability scanning vs penetration testing",
+        paragraphs: [
+          "<strong>EASM</strong> answers <em>what do we expose?</em> It discovers assets you may not know about and monitors them continuously. <strong>Vulnerability scanning</strong> checks known assets for known weaknesses. <strong>Penetration testing</strong> proves what an attacker could actually do with them.",
+          "They work best together: EASM keeps your asset list complete, scanning keeps it patched, and periodic penetration tests show which exposures are genuinely dangerous. See <a href=\"/blogs/penetration-testing-vs-vulnerability-scanning\">penetration testing vs vulnerability scanning</a> for how the last two differ.",
+        ],
+      },
+      {
+        title: "Why it matters for UAE companies",
+        items: [
+          "<strong>Fast cloud adoption:</strong> new cloud services and SaaS tools get launched quickly, and the asset inventory rarely keeps up.",
+          "<strong>Regulatory expectations:</strong> the UAE Information Assurance Standards, the Dubai ISR, and sector regulators such as the CBUAE, DFSA and FSRA all expect organizations in scope to know their assets and manage vulnerabilities.",
+          "<strong>Data protection:</strong> an exposed database or storage bucket holding personal data can become a reportable breach under the PDPL or the DIFC and ADGM data protection laws.",
+          "<strong>Customer and tender questionnaires:</strong> government and enterprise buyers increasingly ask how you monitor your external exposure.",
+        ],
+      },
+      {
+        title: "What our EASM service includes",
+        items: [
+          "<strong>Discovery:</strong> mapping your domains, subdomains, IP ranges, cloud services and third-party hosted assets.",
+          "<strong>Risk ranking:</strong> each exposure ranked by real business risk, not just a severity score, with the riskiest fixed first.",
+          "<strong>Continuous monitoring:</strong> alerts when new assets appear, certificates expire or new vulnerabilities affect what you expose.",
+          "<strong>Validation:</strong> our testers confirm which findings are actually exploitable, so you don't chase false positives.",
+          "<strong>Clear fixes:</strong> plain-language guidance your team can act on, and a retest once fixed.",
+          "<strong>Reporting:</strong> evidence you can share with auditors, regulators and customers.",
+        ],
+      },
+      {
+        title: "How to choose an EASM vendor in the UAE",
+        items: [
+          "Ask how they discover assets you haven't told them about, not just scan a list you provide.",
+          "Check that findings are validated by people, not dumped from a tool.",
+          "Make sure results are ranked by business risk with clear fixes.",
+          "Ask whether penetration testing is available to prove the impact of serious exposures.",
+          "Confirm they understand UAE data protection and sector requirements that apply to you.",
+        ],
+      },
+    ],
+    steps: [
+      { title: "Discover", body: "Map everything you expose to the internet, including assets nobody remembers launching." },
+      { title: "Rank", body: "Prioritize exposures by real risk to your business." },
+      { title: "Fix", body: "Clear remediation steps, validated by testing, with a retest included." },
+      { title: "Monitor", body: "Continuous alerts as your attack surface changes." },
+    ],
+    faqs: [
+      {
+        q: "What is external attack surface management?",
+        a: "External attack surface management (EASM) is the continuous discovery and monitoring of everything your company exposes to the internet, such as domains, cloud services and login pages, so risky exposures can be fixed before attackers find them.",
+      },
+      {
+        q: "What is the difference between EASM and a vulnerability scan?",
+        a: "A vulnerability scan checks the assets you already know about for known weaknesses. EASM first discovers what you expose, including assets you didn't know about, and keeps monitoring as it changes. Most companies need both.",
+      },
+      {
+        q: "Is external attack surface monitoring a one-time project?",
+        a: "No. Your attack surface changes every time someone launches a site, opens a cloud service or adds a SaaS tool, so monitoring works best continuously. Many companies start with a one-off discovery assessment and then move to ongoing monitoring.",
+      },
+      {
+        q: "Do UAE regulations require attack surface management?",
+        a: "They don't usually name EASM, but frameworks such as the UAE IA Standards, the Dubai ISR and sector rules from the CBUAE, DFSA and FSRA expect organizations in scope to maintain an asset inventory and manage vulnerabilities, which EASM directly supports.",
+      },
+      {
+        q: "How do we get started?",
+        a: "Book a free 30-minute assessment. We'll discuss your environment and what you expose to the internet, then outline the likely highest-risk issues and a plan, whether or not you work with us afterwards.",
+      },
+    ],
+    guides: ["penetration-testing-vs-vulnerability-scanning", "how-to-choose-a-penetration-testing-company-uae"],
+    keywords: [
+      "external attack surface management UAE",
+      "external attack surface management Dubai",
+      "external attack surface monitoring UAE",
+      "attack surface management vendors UAE",
+      "EASM UAE",
+      "attack surface monitoring Dubai",
+    ],
+    updatedAt: "2026-12-03",
+  },
+  {
+    region: "uae",
     slug: "managed-soc-mdr",
     serviceId: "managed-detection-response",
     seoTitle: "MDR & Managed SOC Services in Dubai, UAE",
