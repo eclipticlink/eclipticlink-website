@@ -135,7 +135,7 @@ export const blogPosts: BlogPost[] = [
       {"type": "ol", "items": ["Confirm your scope: directly regulated, or bound through client contracts.", "Download the latest ECC from NCA and assign an owner to every control.", "Run a gap assessment and rank gaps by risk and effort.", "Fix governance foundations first: the cybersecurity function, strategy, and policies.", "Close technical gaps: access, logging, vulnerabilities, backups, and testing.", "Organize evidence per control so you are ready for NCA compliance assessments and client audits."]},
       {"type": "h2", "text": "Key takeaways"},
       {"type": "ul", "items": ["The ECC applies directly to government and CNI organizations, and indirectly to many of their suppliers. Other private companies should check NCNICC-1:2025.", "It covers governance, defense, resilience, and third-party and cloud security.", "Governance gaps, such as an independent cybersecurity function and real policies, are the most common blockers.", "Work from the latest NCA version, and keep evidence organized per control."]},
-      {"type": "p", "text": "EclipticLink supports Saudi organizations with <a href=\"/services/compliance-grc\">NCA ECC gap assessments and remediation</a>, <a href=\"/services/penetration-testing\">penetration testing</a>, and ongoing monitoring. See our <a href=\"/locations/saudi-arabia\">cybersecurity services in Saudi Arabia</a>. This guide is general information, not legal advice; always confirm requirements against NCA's official publications."},
+      {"type": "p", "text": "EclipticLink supports Saudi organizations with <a href=\"/locations/saudi-arabia/nca-ecc-compliance\">NCA ECC gap assessments and remediation</a>, <a href=\"/services/penetration-testing\">penetration testing</a>, and ongoing monitoring. See our <a href=\"/locations/saudi-arabia\">cybersecurity services in Saudi Arabia</a>. This guide is general information, not legal advice; always confirm requirements against NCA's official publications."}
     ],
   },
   {
@@ -1198,10 +1198,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "third-party-risk-management-guide",
-    title: "Third-Party Risk Management: A Practical Guide",
+    title: "Third-Party Risk Management Lifecycle: A Practical Guide",
     excerpt: "Vendors can see your data, reach your systems and ship code you run. Here is how to build a third-party risk program that finds the risky ones without burying procurement in questionnaires.",
-    metaDescription: "A practical guide to third-party risk management (TPRM): building a vendor inventory, tiering suppliers, assessing security, contract clauses and ongoing monitoring.",
+    metaDescription: "The third-party risk management (TPRM) lifecycle, step by step: vendor inventory, risk tiering, due diligence, contracts, monitoring and offboarding.",
     publishedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
     category: "Compliance",
     relatedService: "compliance-grc",
     relatedLocation: "uae",
@@ -1230,6 +1231,10 @@ export const blogPosts: BlogPost[] = [
       {
         q: "Is a SOC 2 report enough to approve a vendor?",
         a: "It is strong evidence, but read it properly: check the period covered, the scope, any exceptions, carved-out subservice organizations and the user controls you are expected to run. A report that doesn't cover the service you are buying proves little.",
+      },
+      {
+        q: "How do you choose a third-party risk management vendor or platform?",
+        a: "Start with your process, not the tool: how many vendors you have, how you tier them and who reviews them. Then look for support for tiered questionnaires, evidence storage, reassessment reminders, vendor breach alerts and reporting. Smaller programs often do well with a structured register first and a platform later.",
       },
       {
         q: "Who should own third-party risk?",
@@ -1262,6 +1267,58 @@ export const blogPosts: BlogPost[] = [
       {
         type: "blockquote",
         text: "The goal of TPRM is not to assess every vendor. It is to know which vendors matter, and to be confident about those.",
+      },
+      {
+        type: "h2",
+        text: "The third-party risk management lifecycle",
+      },
+      {
+        type: "p",
+        text: "Every vendor relationship moves through the same phases. A TPRM program works when each phase has a clear owner and a clear trigger, so nobody can skip one:",
+      },
+      {
+        type: "table",
+        headers: [
+          "Phase",
+          "What happens",
+          "Typical owner",
+        ],
+        rows: [
+          [
+            "1. Planning and sourcing",
+            "Define the need, the data and access involved, and the risk tier",
+            "Business owner with procurement",
+          ],
+          [
+            "2. Due diligence",
+            "Assess security, privacy and resilience in proportion to the tier",
+            "Security or risk team",
+          ],
+          [
+            "3. Contracting",
+            "Agree security terms, breach notification, audit rights and data return",
+            "Legal and procurement",
+          ],
+          [
+            "4. Onboarding",
+            "Grant only the access needed, record it, and set a review date",
+            "IT and the business owner",
+          ],
+          [
+            "5. Ongoing monitoring",
+            "Reassess on schedule, track incidents and changes in scope",
+            "Security or risk team",
+          ],
+          [
+            "6. Offboarding",
+            "Revoke access, rotate credentials, confirm data deletion",
+            "IT and the business owner",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The steps below show how to set up these phases in practice, starting with the inventory everything else depends on.",
       },
       {
         type: "h2",
@@ -1471,10 +1528,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "phishing-simulation-that-changes-behaviour",
-    title: "Phishing Simulations That Actually Change Behaviour",
+    title: "Do Phishing Simulations Work? How to Change Behaviour",
     excerpt: "Click rates are easy to measure and easy to game. Here is how to run phishing simulations that build a reporting habit, earn staff trust and give leadership numbers that mean something.",
-    metaDescription: "How to run phishing simulations and security awareness training that change behaviour: realistic scenarios, just-in-time training, report-rate metrics and staff trust.",
+    metaDescription: "Do phishing simulations work? How to run simulations and awareness training that change behaviour, which metrics to track, and how to keep staff trust.",
     publishedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
     category: "Security Awareness",
     relatedService: "penetration-testing",
     relatedLocation: "united-kingdom",
@@ -1495,6 +1553,10 @@ export const blogPosts: BlogPost[] = [
       {
         q: "What is a good phishing click rate?",
         a: "There is no universal target, because click rates depend heavily on how hard the scenario is. A rising report rate and a falling time-to-first-report are better signs of progress than any single click rate.",
+      },
+      {
+        q: "Do phishing simulations actually work?",
+        a: "They work when they build a habit of reporting, not just when click rates fall. Realistic scenarios, short training at the moment someone clicks, one-click reporting and tracking report rate and time-to-report over several months are what make the difference.",
       },
       {
         q: "Should people who click be disciplined?",
@@ -1535,6 +1597,14 @@ export const blogPosts: BlogPost[] = [
       {
         type: "blockquote",
         text: "The most valuable person in a phishing attack is not the one who didn't click. It is the one who reported it first.",
+      },
+      {
+        type: "h2",
+        text: "Do phishing simulations actually work?",
+      },
+      {
+        type: "p",
+        text: "They can, but the evidence depends on how they are run. Programs that only send occasional generic lures and assign long annual courses tend to show little lasting change. Programs that use realistic scenarios, give short training at the moment someone is caught out, make reporting easy and track reporting over time are the ones that change habits. If yours runs simulations but can't show risk going down, the usual causes are measuring clicks instead of reports, scenarios that don't match real attacks, and no follow-up with the teams attackers target most.",
       },
       {
         type: "h2",
@@ -1682,9 +1752,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "agentic-mdr-ai-agents-in-the-soc",
-    title: "Agentic MDR: What AI Agents Should Do in a SOC",
+    title: "What Is Agentic MDR? How AI Agents Work in a SOC",
     excerpt: "Agentic MDR promises AI agents that investigate and respond on their own. Here is what that means in practice, where autonomy is safe, where a person must decide, and what to ask a provider.",
-    metaDescription: "What is agentic MDR? How AI agents investigate and respond in a SOC, which actions are safe to automate, where humans must decide, and questions to ask a provider.",
+    metaDescription: "What is agentic MDR? How AI agents work in a SOC, the roles they play, what is safe to automate, where humans decide, and what to ask a provider.",
     publishedAt: "2026-11-27",
     updatedAt: "2026-12-03",
     category: "Detection & Response",
@@ -1718,6 +1788,10 @@ export const blogPosts: BlogPost[] = [
       {
         q: "What is the difference between agentic MDR and traditional MDR?",
         a: "In traditional MDR, analysts do most of the triage and investigation by hand and respond through fixed playbooks. In agentic MDR, AI agents triage and investigate every alert and run pre-approved containment immediately, while analysts make the judgement calls and approve anything with business impact.",
+      },
+      {
+        q: "Should we replace our MDR provider with an AI SOC?",
+        a: "Not just because a product is labelled AI. Compare measured results first: time to detect and contain, false-positive rates and how often automated actions caused disruption. Many organizations get the benefits by asking their current provider about agentic capabilities, or by choosing an agentic MDR service that still keeps analysts accountable, rather than replacing people with software alone.",
       },
       {
         q: "Will agentic MDR replace security analysts?",
@@ -1787,6 +1861,58 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "Many services marketed as agentic MDR sit somewhere between the second and third levels. None of them is automatically better; what matters is that the level is clear and appropriate for each type of action.",
+      },
+      {
+        type: "h2",
+        text: "The agents inside agentic MDR",
+      },
+      {
+        type: "p",
+        text: "Agentic MDR is rarely one AI doing everything. Most designs split the work between specialised agents, each with a narrow job and narrow permissions. The names vary by provider, but the roles are similar:",
+      },
+      {
+        type: "table",
+        headers: [
+          "Agent",
+          "What it does",
+          "What it should not do",
+        ],
+        rows: [
+          [
+            "Sensor or collection agent",
+            "Pulls alerts and logs from EDR, identity, email and cloud tools",
+            "Change anything in those tools",
+          ],
+          [
+            "Enrichment agent",
+            "Adds context: user, device, asset value, threat intelligence, past alerts",
+            "Make the final verdict on its own evidence",
+          ],
+          [
+            "Investigative agent",
+            "Asks follow-up questions, queries logs, builds the timeline and proposes a verdict",
+            "Take containment actions directly",
+          ],
+          [
+            "Response agent",
+            "Runs pre-approved containment steps from the playbook",
+            "Act outside the approved list or without logging",
+          ],
+          [
+            "Detection advisor agent",
+            "Spots gaps and noisy rules and proposes new or tuned detections",
+            "Deploy detection changes without review",
+          ],
+          [
+            "Reporting agent",
+            "Drafts incident summaries and monthly reports",
+            "Send customer communications unchecked",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Splitting the roles limits the damage if any one agent is wrong or manipulated, because no single agent can both decide and act on high-impact steps.",
       },
       {
         type: "h2",

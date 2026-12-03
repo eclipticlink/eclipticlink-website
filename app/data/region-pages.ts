@@ -20,8 +20,7 @@ export const regionPages: RegionPage[] = [
     slug: "data-protection-services",
     serviceId: "compliance-grc",
     seoTitle: "Data Protection Services in Dubai & the UAE",
-    metaDescription:
-      "Data protection and data security services in Dubai and the UAE: PDPL, DIFC, ADGM and GDPR readiness, data mapping, security controls and breach response.",
+    metaDescription: "Data protection services in Dubai and the UAE: PDPL, DIFC, ADGM and GDPR readiness, data mapping, security controls and breach response. Free assessment.",
     h1: "Data protection and data security services in the UAE",
     eyebrow: "Data protection · UAE",
     intro:
@@ -130,15 +129,14 @@ export const regionPages: RegionPage[] = [
       "DIFC data protection",
       "ADGM data protection",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "uae",
     slug: "managed-soc-mdr",
     serviceId: "managed-detection-response",
-    seoTitle: "Managed SOC & MDR Services in Dubai, UAE",
-    metaDescription:
-      "Managed SOC and MDR for companies in Dubai, Abu Dhabi and the UAE: AI-assisted 24/7 monitoring, threat hunting and analyst-approved response.",
+    seoTitle: "MDR & Managed SOC Services in Dubai, UAE",
+    metaDescription: "24/7 managed detection and response for Dubai, Abu Dhabi and UAE companies: AI-assisted monitoring and analyst-approved response. Book a free assessment.",
     h1: "Managed SOC and MDR services in the UAE",
     eyebrow: "Managed SOC · UAE",
     intro:
@@ -295,15 +293,14 @@ export const regionPages: RegionPage[] = [
       "24/7 security monitoring Dubai",
       "critical asset monitoring UAE",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "saudi-arabia",
     slug: "managed-soc-mdr",
     serviceId: "managed-detection-response",
-    seoTitle: "Managed SOC & MDR Services in Saudi Arabia",
-    metaDescription:
-      "Managed SOC and MDR for Saudi companies: AI-assisted 24/7 monitoring, threat hunting and analyst-approved response, aligned to NCA expectations.",
+    seoTitle: "MDR & Managed SOC Services in Saudi Arabia",
+    metaDescription: "24/7 managed detection and response for Saudi companies, aligned to NCA expectations: AI-assisted monitoring, analyst-approved response. Free assessment.",
     h1: "Managed SOC and MDR services in Saudi Arabia",
     eyebrow: "Managed SOC · Saudi Arabia",
     intro:
@@ -435,7 +432,7 @@ export const regionPages: RegionPage[] = [
       "SOC as a service Riyadh",
       "NCA ECC monitoring",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "pakistan",
@@ -715,9 +712,8 @@ export const regionPages: RegionPage[] = [
     region: "uae",
     slug: "penetration-testing",
     serviceId: "penetration-testing",
-    seoTitle: "Penetration Testing in Dubai & the UAE",
-    metaDescription:
-      "Penetration testing in Dubai, Abu Dhabi and the UAE: web, API, mobile, network and cloud testing with reports that support regulator, tender and client reviews.",
+    seoTitle: "Penetration Testing Services in Dubai & UAE",
+    metaDescription: "Penetration testing for Dubai and UAE companies: web, API, mobile, network and cloud, with clear reports for regulators, tenders and clients. Free assessment.",
     h1: "Penetration testing in Dubai and the UAE",
     eyebrow: "Penetration testing · UAE",
     intro:
@@ -872,7 +868,7 @@ export const regionPages: RegionPage[] = [
       "API penetration testing Dubai",
       "penetration testing company Dubai",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "uae",
@@ -1047,9 +1043,8 @@ export const regionPages: RegionPage[] = [
     region: "saudi-arabia",
     slug: "penetration-testing",
     serviceId: "penetration-testing",
-    seoTitle: "Penetration Testing in Saudi Arabia",
-    metaDescription:
-      "Penetration testing for Saudi companies and suppliers: web, API, mobile, network and cloud testing that supports NCA ECC, SAMA and client security reviews.",
+    seoTitle: "Penetration Testing Services in Saudi Arabia",
+    metaDescription: "Penetration testing for Saudi companies and suppliers: web, API, mobile, network and cloud, with reports for NCA ECC, SAMA and client reviews. Free assessment.",
     h1: "Penetration testing in Saudi Arabia",
     eyebrow: "Penetration testing · Saudi Arabia",
     intro:
@@ -1194,15 +1189,14 @@ export const regionPages: RegionPage[] = [
       "SAMA penetration testing",
       "penetration testing company Saudi Arabia",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "united-kingdom",
     slug: "cyber-essentials-readiness",
     serviceId: "compliance-grc",
     seoTitle: "Cyber Essentials Readiness for UK Businesses",
-    metaDescription:
-      "Cyber Essentials and Cyber Essentials Plus readiness for UK businesses: fix gaps in the five controls and pass first time, with help keeping them in place all year.",
+    metaDescription: "Pass Cyber Essentials or Cyber Essentials Plus first time: we find and fix gaps in the five controls, then help you keep them in place. Book a free assessment.",
     h1: "Cyber Essentials readiness for UK businesses",
     eyebrow: "Cyber Essentials · UK",
     intro:
@@ -1338,6 +1332,10 @@ export const regionPages: RegionPage[] = [
         a: "No, but many UK customers and insurers expect one in addition to Cyber Essentials, especially for internet-facing applications.",
       },
       {
+        q: "How long does it take to get Cyber Essentials?",
+        a: "Preparation depends on your gaps: a business with up-to-date devices and MFA already in place may be ready in a couple of weeks, while one with unsupported software or shared admin accounts needs longer. Once you submit the self-assessment, certification is often confirmed within a few working days. Cyber Essentials Plus adds a technical audit, which must be completed within three months of the basic certification.",
+      },
+      {
         q: "How do we get started?",
         a: "Book a free 30-minute assessment. We'll look at your setup and tell you what stands between you and certification.",
       },
@@ -1351,7 +1349,7 @@ export const regionPages: RegionPage[] = [
       "Cyber Essentials help",
       "Cyber Essentials requirements",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "uae",
@@ -1586,8 +1584,8 @@ export const regionPages: RegionPage[] = [
     region: "united-kingdom",
     slug: "managed-soc-mdr",
     serviceId: "managed-detection-response",
-    seoTitle: "Managed SOC & MDR Services in the UK",
-    metaDescription: "Managed SOC and MDR for UK businesses: AI-assisted 24/7 monitoring and analyst-approved response, with incident records that support ICO reporting and insurers.",
+    seoTitle: "MDR & Managed SOC Services in the UK",
+    metaDescription: "24/7 MDR for UK businesses on the EDR and Microsoft 365 you already use: AI-assisted monitoring, analyst-approved response, ICO-ready records. Free assessment.",
     h1: "Managed SOC and MDR services in the UK",
     eyebrow: "Managed SOC · UK",
     intro: "24/7 detection and response for UK SMEs and scale-ups, without hiring a round-the-clock security team.",
@@ -1691,14 +1689,14 @@ export const regionPages: RegionPage[] = [
       "24/7 security monitoring UK",
       "managed SOC London",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "united-states",
     slug: "managed-soc-mdr",
     serviceId: "managed-detection-response",
-    seoTitle: "Managed SOC & MDR Services in the US",
-    metaDescription: "Managed SOC and MDR for US companies: 24/7 AI-assisted monitoring and analyst-approved response, supporting SEC, NYDFS, HIPAA and cyber insurance requirements.",
+    seoTitle: "MDR & Managed SOC Services in the US",
+    metaDescription: "24/7 MDR for US companies on your existing EDR, identity and cloud tools, with evidence for SOC 2, HIPAA, SEC and insurers. Book a free 30-minute assessment.",
     h1: "Managed SOC and MDR services in the US",
     eyebrow: "Managed SOC · US",
     intro: "Round-the-clock detection and response for US companies that need enterprise-grade monitoring without building a 24/7 SOC.",
@@ -1815,7 +1813,7 @@ export const regionPages: RegionPage[] = [
       "24/7 security monitoring US",
       "is MDR worth it",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
   {
     region: "uae",
@@ -1986,6 +1984,156 @@ export const regionPages: RegionPage[] = [
       "PDPL compliance UAE",
       "DIFC DPO",
       "ADGM DPO",
+    ],
+    updatedAt: "2026-12-03",
+  },
+  {
+    region: "saudi-arabia",
+    slug: "nca-ecc-compliance",
+    serviceId: "compliance-grc",
+    seoTitle: "NCA ECC Compliance Services in Saudi Arabia",
+    metaDescription: "NCA ECC compliance services for Saudi government entities, CNI operators and their suppliers: gap assessment, remediation and evidence. Book a free assessment.",
+    h1: "NCA ECC compliance services in Saudi Arabia",
+    eyebrow: "NCA ECC · Saudi Arabia",
+    intro: "Whether the ECC applies to you directly or arrives through a client contract, we take you from gap assessment to evidence you can show, without turning your team into full-time auditors.",
+    answer: "NCA ECC compliance means meeting the National Cybersecurity Authority's Essential Cybersecurity Controls, the national baseline for Saudi government organizations, critical national infrastructure and, through contracts, many of their suppliers. A compliance engagement confirms which NCA frameworks apply to you, measures your gaps against the current version (ECC-2:2024), fixes them in priority order and builds the evidence to prove it.",
+    sections: [
+      {
+        title: "Which NCA framework applies to you?",
+        table: {
+          headers: [
+            "Your situation",
+            "What usually applies",
+          ],
+          rows: [
+            [
+              "Government organization or its company",
+              "ECC-2:2024, plus the Critical Systems Cybersecurity Controls for critical systems",
+            ],
+            [
+              "Owner or operator of critical national infrastructure",
+              "ECC-2:2024, plus the specialist frameworks relevant to your systems",
+            ],
+            [
+              "Private company outside CNI",
+              "The Non-CNI Private Sector Entities Cybersecurity Controls (NCNICC-1:2025), scaled by company size",
+            ],
+            [
+              "Supplier to government or CNI clients",
+              "ECC requirements passed down through contracts and security questionnaires",
+            ],
+            [
+              "Cloud provider, or customer hosting sensitive data",
+              "The Cloud Cybersecurity Controls (CCC)",
+            ],
+            [
+              "Industrial or operational technology",
+              "The Operational Technology Cybersecurity Controls (OTCC)",
+            ],
+            [
+              "Bank or other SAMA-regulated institution",
+              "The SAMA Cyber Security Framework, often alongside NCA requirements",
+            ],
+          ],
+        },
+        after: [
+          "Getting this right first avoids the most expensive mistake: building a program against the wrong framework, or the out-of-date 2018 version of the ECC.",
+        ],
+      },
+      {
+        title: "What our NCA ECC compliance service includes",
+        items: [
+          "<strong>Scoping:</strong> which entities, systems and frameworks are in scope, including client contract requirements.",
+          "<strong>Gap assessment</strong> against every applicable control in the current ECC, with a clear status for each.",
+          "<strong>Risk assessment</strong> and a remediation roadmap ordered by risk and effort.",
+          "<strong>Policies and procedures</strong> written to fit how your organization actually works.",
+          "<strong>Technical remediation support:</strong> MFA, logging and monitoring, vulnerability management, backups and hardening.",
+          "<strong>Penetration testing</strong> and vulnerability assessments the controls call for.",
+          "<strong>An evidence pack</strong> mapped control by control, ready for compliance reviews and client audits.",
+        ],
+      },
+      {
+        title: "Where Saudi organizations usually fall short",
+        items: [
+          "The cybersecurity function still reports inside IT rather than operating independently.",
+          "Cybersecurity roles aren't yet filled by qualified, full-time Saudi professionals as the ECC expects.",
+          "The asset inventory misses cloud services, SaaS tools and shadow IT.",
+          "Supplier and cloud contracts don't contain the security requirements the third-party domain needs.",
+          "Vulnerability fixes and penetration tests have no defined timelines or owners.",
+          "Business continuity plans don't cover cyber incidents.",
+          "Logs are collected but not monitored, or not kept long enough to investigate an incident.",
+        ],
+      },
+      {
+        title: "ECC for SaaS vendors and suppliers",
+        paragraphs: [
+          "Many technology companies first meet the ECC as a long security questionnaire from a ministry, a semi-government company or a CNI client. Clear, evidenced answers often decide whether you win the contract.",
+          "We help suppliers answer accurately, close the gaps the questionnaire exposes and prepare a reusable evidence set: policies, access control and MFA, logging, vulnerability management, penetration test results, incident response and data hosting arrangements.",
+        ],
+      },
+      {
+        title: "Data hosting: check beyond the ECC",
+        paragraphs: [
+          "The 2024 version of the ECC no longer contains the explicit in-country hosting requirement of the 2018 version. Where your data can live is now shaped mainly by SDAIA's National Data Management Office, rules on government data, sector regulators and the Personal Data Protection Law. We review these alongside the ECC so your cloud decisions hold up.",
+        ],
+      },
+    ],
+    steps: [
+      {
+        title: "Scope",
+        body: "Confirm which NCA frameworks and client requirements apply.",
+      },
+      {
+        title: "Assess",
+        body: "Measure every applicable control and rank the gaps.",
+      },
+      {
+        title: "Remediate",
+        body: "Fix gaps in priority order, with policies and technical changes.",
+      },
+      {
+        title: "Evidence",
+        body: "Build a control-by-control evidence pack and keep it current.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Does the NCA ECC apply to private companies?",
+        a: "Directly, it applies to private companies that own, operate or host critical national infrastructure. Other private companies may fall under the NCNICC-1:2025 controls, and many meet ECC requirements anyway because government and CNI clients write them into contracts.",
+      },
+      {
+        q: "What is the current version of the ECC?",
+        a: "ECC-2:2024, which groups the controls into four main domains: governance, defense, resilience, and third-party and cloud cybersecurity. Industrial control system controls now sit in the separate OT controls. Always check NCA's website for the latest version before an assessment.",
+      },
+      {
+        q: "How long does NCA ECC compliance take?",
+        a: "A gap assessment usually takes a few weeks. Remediation depends on what's missing: organizations with a mature security program may need a few months, while those building a cybersecurity function from scratch should plan for longer.",
+      },
+      {
+        q: "Do we need both the ECC and the SAMA Cyber Security Framework?",
+        a: "Financial institutions regulated by the Saudi Central Bank follow the SAMA framework and may also need to meet NCA requirements. We map the two together so one set of controls and evidence covers both where they overlap.",
+      },
+      {
+        q: "Can you help with the NCNICC controls?",
+        a: "Yes. For private companies outside critical infrastructure, we assess you against the NCNICC requirements for your size and build the program in the same way, reusing anything that also supports client ECC questionnaires.",
+      },
+      {
+        q: "How do we get started?",
+        a: "Book a free 30-minute assessment. We'll look at where you stand and outline a practical plan, whether or not you work with us afterwards.",
+      },
+    ],
+    guides: [
+      "nca-ecc-compliance-checklist-saudi-arabia",
+      "third-party-risk-management-guide",
+    ],
+    keywords: [
+      "NCA ECC compliance services",
+      "NCA ECC consultant",
+      "ECC compliance Saudi Arabia",
+      "NCA compliance",
+      "Essential Cybersecurity Controls",
+      "NCNICC compliance",
+      "ECC-2:2024",
     ],
     updatedAt: "2026-12-03",
   },
