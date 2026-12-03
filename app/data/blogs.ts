@@ -140,14 +140,14 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "mcp-security-risks",
-    updatedAt: "2026-11-22",
-    faqs: [{"q": "What is the Model Context Protocol (MCP)?", "a": "MCP is an open protocol that lets AI assistants connect to external tools and data sources through MCP servers. It standardizes the connection, so a model can read files, query systems or take actions without a custom integration for each tool."}, {"q": "Are MCP servers safe to use?", "a": "They can be, but only with controls around them. An MCP server runs with whatever access you give it, so a malicious or compromised server, or a prompt injection that reaches it, can misuse that access. Vet the source, pin versions, grant least privilege, and require human approval for sensitive actions."}, {"q": "What is tool poisoning in MCP?", "a": "Tool poisoning is when a tool's description or metadata contains hidden instructions that the model reads and follows. Because models treat tool descriptions as trusted context, a poisoned tool can steer the assistant into leaking data or calling other tools."}, {"q": "How do I secure an MCP integration?", "a": "Inventory every server, install only from sources you trust, pin and review versions, scope credentials per tool, isolate servers from sensitive networks, log every tool call, and require confirmation before actions that change or send data."}],
+    updatedAt: "2026-12-03",
+    faqs: [{"q": "What is the Model Context Protocol (MCP)?", "a": "MCP is an open protocol that lets AI assistants connect to external tools and data sources through MCP servers. It standardizes the connection, so a model can read files, query systems or take actions without a custom integration for each tool."}, {"q": "Are MCP servers safe to use?", "a": "They can be, but only with controls around them. An MCP server runs with whatever access you give it, so a malicious or compromised server, or a prompt injection that reaches it, can misuse that access. Vet the source, pin versions, grant least privilege, and require human approval for sensitive actions."}, {"q": "What is tool poisoning in MCP?", "a": "Tool poisoning is when a tool's description or metadata contains hidden instructions that the model reads and follows. Because models treat tool descriptions as trusted context, a poisoned tool can steer the assistant into leaking data or calling other tools."}, {"q": "How do I secure an MCP integration?", "a": "Inventory every server, install only from sources you trust, pin and review versions, scope credentials per tool, isolate servers from sensitive networks, log every tool call, and require confirmation before actions that change or send data."}, {"q": "What are the security risks of MCP connectors?", "a": "Connectors give an AI assistant access to business systems such as email, drives and CRMs. The main risks are broad permissions, prompt injection from content the assistant reads, and data leaving through another connector. Allow only approved connectors, keep permissions narrow and review who has connected what."}, {"q": "What is MCP supply chain risk?", "a": "It is the risk that malicious or vulnerable code reaches you through an MCP server, its dependencies or its maintainers, for example a typosquatted package, a hijacked maintainer account or a malicious update. Pin versions, prefer official and signed releases, and keep an inventory of approved servers."}, {"q": "Can MCP server security be checked automatically?", "a": "Partly. Scanners catch suspicious descriptions, known-bad packages and exposed secrets. Authorization flaws, command injection and risky combinations of servers usually need manual testing by someone who understands both the server and how the model uses it."}],
     sources: [{"title": "Model Context Protocol: Security Best Practices", "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices"}, {"title": "OWASP Top 10 for LLM Applications", "url": "https://genai.owasp.org/llm-top-10/"}, {"title": "MITRE ATLAS", "url": "https://atlas.mitre.org/"}],
-    title: "MCP Security Risks: Server Risks and a Checklist",
+    title: "MCP Server Security: Risks, Safety and a Checklist",
     excerpt:
       "The Model Context Protocol makes it easy to give AI assistants new tools. It also makes it easy to give an attacker a path into your data. Here are the risks, and a checklist to use before you connect.",
     metaDescription:
-      "MCP security risks explained: MCP server risks such as tool poisoning, rug pulls, prompt injection and token theft, plus a checklist to vet MCP servers.",
+      "MCP server security explained: are MCP servers safe, the main risks (tool poisoning, rug pulls, prompt injection, token theft, supply chain) and a checklist.",
     publishedAt: "2026-11-09",
     category: "AI Security",
     relatedService: "ai-security",
@@ -169,6 +169,14 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "That convenience is the problem. Every MCP server you connect is code you are trusting, with access to data and actions, and with a direct line into your model's context. This guide explains the main MCP security risks and gives you a practical checklist to work through before you connect a new server.",
+      },
+      {
+        type: "h2",
+        text: "Are MCP servers safe?",
+      },
+      {
+        type: "p",
+        text: "MCP servers are as safe as the code behind them, the access you give them and the controls around them. The protocol itself is not the main risk. The risk is that each server is third-party code that can read data and take actions on your behalf, and that the model follows instructions hidden in tool descriptions and tool results. A well-maintained official server with narrow permissions, pinned versions and human approval for sensitive actions is a reasonable risk. An unvetted community server holding a broad token, connected to the same assistant as your email and files, is not.",
       },
       { type: "h2", text: "How MCP works, briefly" },
       {
@@ -219,6 +227,10 @@ export const blogPosts: BlogPost[] = [
         type: "p",
         text: "Servers are commonly installed from public package registries and community lists. Typosquatted package names, abandoned projects, and unofficial servers that claim to represent a well-known product are all realistic ways for malicious code to end up on developer machines.",
       },
+      {
+        type: "p",
+        text: "MCP supply chain risk also runs deeper than the server itself. A server depends on its own packages, and remote servers depend on the hosting provider and the maintainer's accounts. Treat an MCP server like any other dependency: check its dependencies, prefer signed releases, and watch for changes in ownership or maintainers.",
+      },
       { type: "h2", text: "The combination that causes breaches" },
       {
         type: "p",
@@ -232,6 +244,72 @@ export const blogPosts: BlogPost[] = [
           ["Untrusted content", "Web fetch, email, issue trackers, chat", "A way for attackers to inject instructions"],
           ["External communication", "Email send, HTTP requests, messaging", "A way to exfiltrate data"],
         ],
+      },
+      {
+        type: "h2",
+        text: "MCP connectors in everyday AI tools",
+      },
+      {
+        type: "p",
+        text: "Many AI assistants now let users add connectors, often built on MCP, to email, calendars, drives, CRMs and code repositories with a couple of clicks. That moves MCP risk from developers' laptops to the whole workforce. An employee who connects a company mailbox and a shared drive to an assistant that also browses the web may have built the lethal trifecta without realizing it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Decide centrally which connectors are allowed, and turn off the rest in admin settings where the tool supports it.",
+          "Prefer connectors that respect existing permissions rather than granting broad, organization-wide access.",
+          "Review which users have connected which accounts, and remove connections that are no longer needed.",
+          "Include AI connectors in your third-party risk process, just like any other app that touches company data.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Risks and the controls that address them",
+      },
+      {
+        type: "table",
+        headers: [
+          "Risk",
+          "Main controls",
+        ],
+        rows: [
+          [
+            "Tool poisoning",
+            "Read full tool descriptions, prefer official servers, use clients that show descriptions to users",
+          ],
+          [
+            "Rug pulls",
+            "Pin versions, review changes before upgrading, alert when tool definitions change",
+          ],
+          [
+            "Tool shadowing",
+            "Limit how many servers share one agent, separate sensitive workloads",
+          ],
+          [
+            "Prompt injection via tool results",
+            "Human approval for outbound and destructive actions, avoid the lethal trifecta",
+          ],
+          [
+            "Over-privileged tokens",
+            "Narrow scopes, short-lived tokens, secrets kept out of config files",
+          ],
+          [
+            "Command injection",
+            "Validate arguments, never build shell commands from strings, sandbox local servers",
+          ],
+          [
+            "Supply chain",
+            "Vet publishers and dependencies, signed releases, an approved-server inventory",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "How to test MCP server security",
+      },
+      {
+        type: "p",
+        text: "Free scanners are a useful first pass: they flag suspicious tool descriptions, known-bad packages and obvious secrets. They can't judge whether a server's authorization is correct, whether model-supplied arguments can reach a shell or file path, or what happens when several servers are combined in one agent. A proper assessment adds manual testing of authentication and authorization, injection attempts through tool descriptions and tool results, argument fuzzing, and a review of the whole agent configuration, not just one server.",
       },
       { type: "h2", text: "Checklist: before you connect an MCP server" },
       { type: "h3", text: "Vet the source" },
@@ -1608,6 +1686,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Agentic MDR promises AI agents that investigate and respond on their own. Here is what that means in practice, where autonomy is safe, where a person must decide, and what to ask a provider.",
     metaDescription: "What is agentic MDR? How AI agents investigate and respond in a SOC, which actions are safe to automate, where humans must decide, and questions to ask a provider.",
     publishedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
     category: "Detection & Response",
     relatedService: "managed-detection-response",
     tags: [
@@ -1635,6 +1714,10 @@ export const blogPosts: BlogPost[] = [
       {
         q: "Can attackers manipulate AI agents in a SOC?",
         a: "They can try. AI agents read attacker-controlled content such as emails, file names and command lines, which makes prompt injection a real risk. Good designs treat that content as untrusted, limit agent permissions and require approval for high-impact actions.",
+      },
+      {
+        q: "What is the difference between agentic MDR and traditional MDR?",
+        a: "In traditional MDR, analysts do most of the triage and investigation by hand and respond through fixed playbooks. In agentic MDR, AI agents triage and investigate every alert and run pre-approved containment immediately, while analysts make the judgement calls and approve anything with business impact.",
       },
       {
         q: "Will agentic MDR replace security analysts?",
@@ -1704,6 +1787,49 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "Many services marketed as agentic MDR sit somewhere between the second and third levels. None of them is automatically better; what matters is that the level is clear and appropriate for each type of action.",
+      },
+      {
+        type: "h2",
+        text: "Agentic MDR vs traditional MDR",
+      },
+      {
+        type: "table",
+        headers: [
+          "",
+          "Traditional MDR",
+          "Agentic MDR",
+        ],
+        rows: [
+          [
+            "Alert triage",
+            "Analysts work through a queue",
+            "Agents triage every alert as it arrives",
+          ],
+          [
+            "Investigation",
+            "Manual queries, minutes to hours per alert",
+            "Agents gather evidence and build timelines in minutes",
+          ],
+          [
+            "Response",
+            "Fixed playbooks or analyst action",
+            "Pre-approved actions run immediately; the rest wait for approval",
+          ],
+          [
+            "Consistency",
+            "Depends on the analyst and the shift",
+            "The same steps every time, with evidence attached",
+          ],
+          [
+            "Role of people",
+            "Most of the investigation work",
+            "Judgement, approvals, hunting and tuning",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The outcome to look for is shorter time to detect and contain, without more disruption from automated actions. Ask any provider for those numbers.",
       },
       {
         type: "h2",

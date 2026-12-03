@@ -1279,6 +1279,19 @@ export const serviceTopics: ServiceTopic[] = [
           "The agent drafts the incident summary; the analyst checks and sends it.",
         ],
       },
+      {
+        title: "Agentic MDR for manufacturing, construction and industrial companies",
+        paragraphs: [
+          "Industrial companies get many of the same attacks as everyone else, such as phishing, account takeover and ransomware, but downtime is far more expensive and the environment is more delicate. Agentic MDR needs different limits here.",
+        ],
+        items: [
+          "<strong>IT and OT are treated differently.</strong> Agents can contain office laptops and cloud accounts automatically, but nothing touches plant control systems, PLCs or safety systems without a person.",
+          "<strong>Contractor and vendor remote access</strong> is watched closely, because it is a common way into industrial networks.",
+          "<strong>Shift-based operations</strong> are learned as normal, so night shifts and weekend maintenance don't cause false alarms.",
+          "<strong>Ransomware early warning</strong> focuses on the file servers and engineering workstations a plant can't run without.",
+          "<strong>Escalation contacts</strong> include operations as well as IT, so containment decisions consider production.",
+        ],
+      },
     ],
     steps: [
       {
@@ -1320,6 +1333,10 @@ export const serviceTopics: ServiceTopic[] = [
         a: "Yes. The agents work through your existing EDR, identity provider, email platform and cloud logs, so you don't need to replace tools to benefit. Which actions they can take depends on what those tools allow and what you approve.",
       },
       {
+        q: "What is agentic MXDR?",
+        a: "MXDR (managed extended detection and response) is MDR that covers identity, email, cloud and network as well as endpoints. Agentic MXDR applies the same agent-led investigation and approval model across all of those sources, which is how we deliver agentic MDR.",
+      },
+      {
         q: "How do we get started?",
         a: "Book a free 30-minute assessment. We'll look at where you stand and outline a practical plan, whether or not you work with us afterwards.",
       },
@@ -1336,7 +1353,7 @@ export const serviceTopics: ServiceTopic[] = [
       "autonomous SOC",
       "AI agents security operations",
     ],
-    updatedAt: "2026-11-27",
+    updatedAt: "2026-12-03",
   },
 ];
 
