@@ -306,6 +306,7 @@ export const serviceTopics: ServiceTopic[] = [
         title: "Why MCP needs its own review",
         paragraphs: [
           "Every MCP server you connect is code you are trusting, with access to whatever its tokens allow. Tool descriptions and results flow straight into the model's context, so a malicious or compromised server can steer the model without the user noticing. Traditional application testing doesn't look at these paths.",
+          "Want to see where you stand first? Our free <a href=\"/resources/mcp-security-checklist\">MCP server security checklist</a> lists 36 controls, from vetting and credentials to remote authorization and monitoring, and shows which critical gaps to close before an assessment.",
         ],
       },
       {

@@ -31,6 +31,9 @@ export function GET() {
       .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
       .map((p) => `- [${p.title}](${SITE_URL}/blogs/${p.slug}): ${p.excerpt}`),
     "",
+    "## Free resources",
+    `- [MCP Server Security Checklist](${SITE_URL}/resources/mcp-security-checklist): 36 interactive controls for vetting, securing and monitoring Model Context Protocol servers and AI agents.`,
+    "",
     "## Company",
     `- [About](${SITE_URL}/about)`,
     `- [All services](${SITE_URL}/services)`,

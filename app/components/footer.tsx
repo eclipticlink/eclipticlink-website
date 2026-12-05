@@ -18,6 +18,7 @@ const company = [
   { label: "All services", href: "/services" },
   { label: "Locations", href: "/locations" },
   { label: "Security insights", href: "/blogs" },
+  { label: "MCP security checklist", href: "/resources/mcp-security-checklist" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -29,7 +30,7 @@ const social = [
 
 export function Footer() {
   return (
-    <footer className="relative border-t border-line bg-bg">
+    <footer className="print:hidden relative border-t border-line bg-bg">
       <div className="container-site px-5 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">

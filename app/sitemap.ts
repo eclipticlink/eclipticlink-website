@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: SITE_URL, changeFrequency: "weekly", priority: 1.0 },
     { url: `${SITE_URL}/services`, changeFrequency: "weekly", priority: 0.95 },
     { url: `${SITE_URL}/blogs`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/resources/mcp-security-checklist`, lastModified: "2026-12-05", changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/contact`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/about`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/privacy`, changeFrequency: "yearly", priority: 0.3 },

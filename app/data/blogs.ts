@@ -312,6 +312,10 @@ export const blogPosts: BlogPost[] = [
         text: "Free scanners are a useful first pass: they flag suspicious tool descriptions, known-bad packages and obvious secrets. They can't judge whether a server's authorization is correct, whether model-supplied arguments can reach a shell or file path, or what happens when several servers are combined in one agent. A proper assessment adds manual testing of authentication and authorization, injection attempts through tool descriptions and tool results, argument fuzzing, and a review of the whole agent configuration, not just one server.",
       },
       { type: "h2", text: "Checklist: before you connect an MCP server" },
+      {
+        type: "p",
+        text: "The short version is below. For the full set of 36 controls, including remote server authorization and monitoring, use our free <a href=\"/resources/mcp-security-checklist\">interactive MCP security checklist</a>, which tracks your progress and exports to Markdown or PDF.",
+      },
       { type: "h3", text: "Vet the source" },
       {
         type: "ul",

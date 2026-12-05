@@ -66,7 +66,7 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${
+      className={`print:hidden fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${
         scrolled || mobileOpen
           ? "border-b border-line bg-white/95 backdrop-blur-md"
           : "border-b border-transparent bg-transparent"

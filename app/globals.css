@@ -1259,3 +1259,9 @@ details.faq[open]::details-content {
     display: none;
   }
 }
+
+@media print {
+  [data-print="hide"] {
+    display: none !important;
+  }
+}
