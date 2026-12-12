@@ -33,6 +33,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/index.html", destination: "/", permanent: true },
+      // Malformed external link reported as 404 in Search Console
+      { source: "/7", destination: "/", permanent: true },
       { source: "/service-details.html", destination: "/services", permanent: true },
       // Common feed paths readers and aggregators guess
       { source: "/rss.xml", destination: "/feed.xml", permanent: true },
