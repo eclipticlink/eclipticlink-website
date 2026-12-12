@@ -32,6 +32,582 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-to-choose-an-mdr-provider-uae",
+    title: "How to Choose an MDR Provider in Dubai and the UAE",
+    excerpt: "Most managed detection and response providers in the UAE promise 24/7 monitoring. Here is how to tell which ones will actually stop an attack, and the questions to ask before you sign.",
+    metaDescription: "How to choose an MDR or managed SOC provider in Dubai and the UAE: response authority, coverage, data residency, UAE regulations, reporting, pricing and red flags.",
+    publishedAt: "2026-12-12",
+    category: "Detection & Response",
+    relatedService: "managed-detection-response",
+    alsoRelated: ["incident-response"],
+    relatedLocation: "uae",
+    tags: [
+      "MDR provider UAE",
+      "MDR services Dubai",
+      "managed SOC Dubai",
+      "managed detection and response UAE",
+      "SOC as a service UAE",
+      "incident response retainer UAE",
+    ],
+    readingTime: 8,
+    faqs: [
+      {
+        q: "What is the difference between MDR and a managed SOC?",
+        a: "The terms overlap. A managed SOC usually means a provider monitors your security alerts around the clock. MDR adds active threat hunting and the authority to respond, such as isolating a device or disabling an account, rather than only notifying you. Ask any provider exactly which actions they take themselves.",
+      },
+      {
+        q: "Does our MDR provider need to store data inside the UAE?",
+        a: "It depends on your sector and the data involved. Health data has strict localization rules under Federal Law No. 2 of 2019, government entities follow their own hosting and security rules, and regulated financial institutions may face requirements from their regulator. Many private companies can use providers that process data abroad, but you should confirm where logs are stored and who can access them.",
+      },
+      {
+        q: "How much does MDR cost in the UAE?",
+        a: "Pricing is usually per endpoint, per user or by data volume, and it varies widely with coverage and response scope. Compare quotes on the same basis: which data sources are included, whether response and incident handling are covered, and what costs extra.",
+      },
+      {
+        q: "Can MDR help with UAE compliance requirements?",
+        a: "Yes. Continuous monitoring, logging and incident response support controls in the UAE IA Regulation, the Dubai ISR, ISO 27001 and data protection laws such as the PDPL, DIFC and ADGM rules. A good provider gives you reports you can use as audit evidence.",
+      },
+      {
+        q: "Do we still need an incident response retainer if we have MDR?",
+        a: "Often yes. MDR contains threats on the systems it monitors, but a serious breach may need forensic investigation, legal and regulatory coordination and recovery work beyond the MDR scope. Check whether your MDR contract includes full incident response or whether a separate retainer is needed.",
+      },
+    ],
+    sources: [
+      {
+        title: "Telecommunications and Digital Government Regulatory Authority (TDRA)",
+        url: "https://tdra.gov.ae/",
+      },
+      {
+        title: "Dubai Electronic Security Center (DESC)",
+        url: "https://www.desc.gov.ae/",
+      },
+      {
+        title: "MITRE ATT&CK",
+        url: "https://attack.mitre.org/",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Almost every managed detection and response (MDR) provider in Dubai and the wider UAE promises 24/7 monitoring, AI-driven detection and fast response. On a sales call they all sound alike. The differences only show up during a real incident, which is the worst time to find out.",
+      },
+      {
+        type: "p",
+        text: "This guide covers the questions that separate providers who will actually stop an attack from those who will send you an email about it. Use it to compare any provider, including us.",
+      },
+      {
+        type: "blockquote",
+        text: "Monitoring tells you something is wrong. Response is what stops it. Make sure you are paying for both.",
+      },
+      {
+        type: "h2",
+        text: "1. Ask exactly what the provider will do on its own",
+      },
+      {
+        type: "p",
+        text: "This is the single biggest difference between providers. Some only watch and notify. Others will contain a threat within minutes, at 3 a.m., without waiting for your team to wake up.",
+      },
+      {
+        type: "table",
+        headers: ["Level", "What happens during an attack", "Typical label"],
+        rows: [
+          ["Alerting only", "You receive an alert or ticket and your team must respond", "Managed SIEM, monitoring service"],
+          ["Guided response", "The provider investigates and tells you what to do", "Managed SOC"],
+          ["Active response", "The provider isolates devices, disables accounts or blocks traffic within agreed limits", "MDR"],
+          ["Full incident handling", "Containment plus investigation, recovery support and reporting", "MDR with incident response"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Agree in writing which actions the provider may take without asking, which need your approval and how quickly they will reach a named person at your company when approval is needed.",
+      },
+      {
+        type: "h2",
+        text: "2. Check what is actually monitored",
+      },
+      {
+        type: "p",
+        text: "Attackers rarely stay on one system. Phishing leads to a stolen Microsoft 365 login, which leads to cloud access, which leads to data theft. A provider that only watches laptops will miss most of that chain. Ask which of these are included in the price:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Endpoints and servers, through EDR software.",
+          "Identity: Microsoft Entra ID, Active Directory and Google Workspace sign-ins.",
+          "Email and collaboration tools such as Microsoft 365.",
+          "Cloud platforms such as AWS, Azure and Google Cloud.",
+          "Firewalls, VPNs and remote access, which are common entry points.",
+          "Critical business applications and, where relevant, operational technology.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Also ask whether you must buy a specific EDR or SIEM product, or whether the provider can work with the tools you already own.",
+      },
+      {
+        type: "h2",
+        text: "3. Ask for numbers, not adjectives",
+      },
+      {
+        type: "p",
+        text: "\"Rapid response\" means nothing. Ask for the provider's measured performance and what the contract guarantees:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Mean time to detect and mean time to respond for high-severity incidents.",
+          "How quickly a person, not a system, looks at a critical alert.",
+          "What share of alerts are escalated to you, and how many of those turn out to be false positives.",
+          "Whether service levels are written into the contract, with consequences if they are missed.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "4. Understand where your data goes",
+      },
+      {
+        type: "p",
+        text: "An MDR service collects logs that can include personal data, emails and details of your systems. In the UAE, where that data is stored can matter:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Healthcare organizations face strict localization rules for health data under Federal Law No. 2 of 2019, with limited exceptions.",
+          "Government entities and critical entities follow the UAE IA Regulation and, in Dubai, DESC requirements, which can include rules on hosting and on which providers may be used.",
+          "Companies in the DIFC and ADGM have their own data protection laws with rules on transfers outside those jurisdictions.",
+          "Regulated financial institutions should check their regulator's outsourcing and data requirements.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Ask where logs are stored, which countries the analysts work from, how long data is kept and how it is deleted when the contract ends. See our <a href=\"/blogs/dubai-uae-cybersecurity-compliance-guide\">Dubai and UAE cybersecurity compliance guide</a> for which rules apply to your company.",
+      },
+      {
+        type: "h2",
+        text: "5. Check UAE-specific fit",
+      },
+      {
+        type: "ul",
+        items: [
+          "Do they cover the UAE working week and public holidays, and can they reach your team in your time zone?",
+          "Does their reporting map to the frameworks you answer to, such as the UAE IA Regulation, Dubai ISR, ISO 27001, PDPL, DIFC or ADGM rules?",
+          "If you are a Dubai government or critical entity, does the provider hold DESC Cyber Force certification where your contract requires it?",
+          "Can they support incident reporting to regulators and help with evidence if you must notify one?",
+        ],
+      },
+      {
+        type: "h2",
+        text: "6. Look at the reports you will receive",
+      },
+      {
+        type: "p",
+        text: "Ask for a sample monthly report and a sample incident report. A good monthly report shows what was detected, what was stopped, which gaps remain and what to improve next, in language your management can follow. A good incident report gives a clear timeline, the root cause and the actions taken. Both are useful as evidence for auditors and enterprise customers.",
+      },
+      {
+        type: "h2",
+        text: "7. Compare pricing on the same basis",
+      },
+      {
+        type: "p",
+        text: "MDR is priced per endpoint, per user, by data volume or as a flat fee, which makes quotes hard to compare. Before comparing totals, confirm for each quote:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Which data sources and how many devices and users are included.",
+          "Whether EDR or SIEM licences are included or extra.",
+          "Whether incident response hours are included, and the rate once they run out.",
+          "What onboarding costs and how long it takes.",
+          "The contract length and the notice period to leave.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Red flags",
+      },
+      {
+        type: "ul",
+        items: [
+          "No clear answer on which actions the provider takes without asking you.",
+          "A requirement to replace all your existing security tools before they can start.",
+          "Service levels for \"acknowledging\" alerts but none for responding to them.",
+          "No sample reports, or reports that are just alert counts.",
+          "Vague answers about where your data is stored and who can see it.",
+          "Long lock-in contracts with no exit plan for your data and detection rules.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Questions to send every shortlisted provider",
+      },
+      {
+        type: "ol",
+        items: [
+          "Which containment actions will you take without our approval, and how fast?",
+          "Which of our systems and data sources are covered at this price?",
+          "What are your measured detection and response times for critical incidents?",
+          "Where will our logs be stored and processed, and for how long?",
+          "Can you share a sample monthly report and a sample incident report?",
+          "Is incident response included, and what happens if an incident needs more hours?",
+          "How do you map your reporting to the UAE frameworks we must follow?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Ask two or three providers the same questions and compare the answers side by side. If you want to see how we answer them, take a look at our <a href=\"/locations/uae/managed-soc-mdr\">managed SOC and MDR service in the UAE</a>.",
+      },
+    ],
+  },
+  {
+    slug: "mdr-vs-edr-vs-xdr",
+    title: "MDR vs EDR vs XDR: What's the Difference and Which Do You Need?",
+    excerpt: "EDR is software, XDR is a broader platform, and MDR is a service run by people. Here is how they fit together, what each one misses, and how to choose for your company.",
+    metaDescription: "MDR vs EDR vs XDR explained: what each one is, how they fit together, managed EDR, what each misses, costs, and how to choose for a small or mid-sized company.",
+    publishedAt: "2026-12-12",
+    category: "Detection & Response",
+    relatedService: "managed-detection-response",
+    tags: [
+      "MDR vs EDR",
+      "MDR vs XDR",
+      "EDR vs XDR",
+      "managed EDR",
+      "EDR software",
+      "outsource MDR",
+    ],
+    readingTime: 7,
+    faqs: [
+      {
+        q: "What is the main difference between EDR and MDR?",
+        a: "EDR is software installed on laptops and servers that detects and lets you respond to threats on those devices. MDR is a service: a team of analysts, usually supported by AI, that monitors your security tools around the clock and responds to threats for you. MDR providers often use EDR as one of their main tools.",
+      },
+      {
+        q: "Is XDR better than EDR?",
+        a: "XDR covers more than EDR. It correlates data from endpoints, identity, email, cloud and network, so it can spot attacks that move between systems. But XDR is still a technology. Without people to watch it and act on it, it can create more alerts than a small team can handle.",
+      },
+      {
+        q: "What is managed EDR?",
+        a: "Managed EDR is a service where a provider runs and monitors your EDR software for you, investigating alerts and isolating infected devices. It is narrower than full MDR, which usually also covers identity, email, cloud and network activity.",
+      },
+      {
+        q: "Do small businesses need MDR or is EDR enough?",
+        a: "EDR alone works only if someone checks and acts on its alerts quickly, including nights and weekends. Most small and mid-sized companies don't have that, so they either buy managed EDR or MDR. If you have a capable in-house security team, EDR or XDR with good processes can be enough.",
+      },
+      {
+        q: "Can I keep my existing EDR if I buy MDR?",
+        a: "Often yes. Many MDR providers work with leading EDR products such as Microsoft Defender for Endpoint, CrowdStrike Falcon and SentinelOne. Ask each provider which products they support and whether keeping yours changes the price or the response they can offer.",
+      },
+    ],
+    sources: [
+      {
+        title: "NIST Cybersecurity Framework 2.0",
+        url: "https://www.nist.gov/cyberframework",
+      },
+      {
+        title: "MITRE ATT&CK",
+        url: "https://attack.mitre.org/",
+      },
+      {
+        title: "NCSC: Small Business Guide",
+        url: "https://www.ncsc.gov.uk/collection/small-business-guide",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "EDR, XDR and MDR are three of the most confusing acronyms in security buying, partly because vendors use them loosely. The short version: <strong>EDR and XDR are technology. MDR is a service.</strong> Most companies end up needing a combination, and the right mix depends on who will watch the alerts at 2 a.m.",
+      },
+      {
+        type: "h2",
+        text: "The quick comparison",
+      },
+      {
+        type: "table",
+        headers: ["", "EDR", "XDR", "MDR"],
+        rows: [
+          ["What it is", "Software on endpoints", "A platform that connects many data sources", "A service run by analysts"],
+          ["What it covers", "Laptops, desktops and servers", "Endpoints plus identity, email, cloud and network", "Whatever the provider's tools monitor, often all of the above"],
+          ["Who responds", "Your team", "Your team", "The provider, within agreed limits"],
+          ["24/7 coverage", "Only if you staff it", "Only if you staff it", "Included"],
+          ["Best for", "Companies with a security team", "Companies with a security team and many tools", "Companies without a 24/7 security team"],
+        ],
+      },
+      {
+        type: "h2",
+        text: "What is EDR?",
+      },
+      {
+        type: "p",
+        text: "Endpoint detection and response (EDR) is software installed on laptops, desktops and servers. It records what happens on each device, such as processes starting, files changing and network connections, and flags behaviour that looks like an attack. It also lets you respond: isolate a device from the network, kill a process or roll back changes.",
+      },
+      {
+        type: "p",
+        text: "EDR replaced traditional antivirus because modern attacks often don't use known malware files. Attackers use legitimate tools like PowerShell and remote access software, which only behaviour-based detection can catch. Well-known EDR products include Microsoft Defender for Endpoint, CrowdStrike Falcon and SentinelOne.",
+      },
+      {
+        type: "p",
+        text: "<strong>What EDR misses:</strong> anything that doesn't happen on a device it is installed on. A stolen Microsoft 365 password used from an attacker's own computer, a misconfigured cloud storage bucket or a malicious inbox rule won't show up in EDR.",
+      },
+      {
+        type: "h2",
+        text: "What is XDR?",
+      },
+      {
+        type: "p",
+        text: "Extended detection and response (XDR) pulls in data beyond endpoints, from identity systems, email, cloud platforms and network tools, and correlates it. That lets it connect the steps of an attack that moves between systems: a phishing email, then a suspicious sign-in, then data downloaded from SharePoint.",
+      },
+      {
+        type: "p",
+        text: "Some XDR products work best with one vendor's own tools. Others are designed to connect products from many vendors. Ask which data sources a product supports natively before you buy.",
+      },
+      {
+        type: "p",
+        text: "<strong>What XDR misses:</strong> people. XDR produces better, more connected alerts, but someone still has to investigate them and decide what to do, including at night and on weekends.",
+      },
+      {
+        type: "h2",
+        text: "What is MDR?",
+      },
+      {
+        type: "p",
+        text: "Managed detection and response (MDR) is a service. A provider's analysts, increasingly supported by AI, monitor your security tools around the clock, hunt for threats, investigate alerts and respond when something is wrong, for example by isolating a device or disabling a compromised account.",
+      },
+      {
+        type: "p",
+        text: "MDR providers usually run on EDR or XDR technology, either yours or theirs. What you are really buying is the team, its processes and its authority to act quickly. Read more in <a href=\"/blogs/ai-powered-mdr-what-it-is-and-how-it-works\">AI-powered MDR: what it is and how it works</a>.",
+      },
+      {
+        type: "h3",
+        text: "Where managed EDR fits",
+      },
+      {
+        type: "p",
+        text: "Managed EDR sits between the two: a provider monitors and responds using your EDR alone. It is cheaper than full MDR and a good step up from unmonitored EDR, but it shares EDR's blind spots in identity, email and cloud.",
+      },
+      {
+        type: "h2",
+        text: "How they work together",
+      },
+      {
+        type: "p",
+        text: "These aren't really competing choices. A typical setup looks like this:",
+      },
+      {
+        type: "ol",
+        items: [
+          "<strong>EDR</strong> on every laptop and server collects device activity and can isolate a device.",
+          "<strong>XDR or a SIEM</strong> brings together EDR data with identity, email, cloud and network logs.",
+          "<strong>MDR</strong> provides the people who watch all of it 24/7 and respond.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How to choose",
+      },
+      {
+        type: "p",
+        text: "Start with one honest question: <strong>if a critical alert fires at 2 a.m. on a Saturday, who will act on it within 30 minutes?</strong>",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Nobody:</strong> you need MDR, or at least managed EDR. Software alone won't help if no one sees the alert.",
+          "<strong>Your in-house team, during office hours only:</strong> consider MDR for nights and weekends, or co-managed MDR where the provider works alongside your team.",
+          "<strong>A 24/7 in-house security team:</strong> EDR plus XDR or a SIEM may be enough. MDR can still add threat hunting and extra capacity.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Then check coverage. Many breaches start with stolen credentials or phishing rather than malware on a device, so make sure whatever you choose watches identity and email, not only devices.",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "ul",
+        items: [
+          "Buying EDR and assuming it is \"handled\" when nobody reviews alerts.",
+          "Choosing an MDR provider that only watches endpoints, leaving Microsoft 365 and cloud accounts unmonitored.",
+          "Buying XDR to reduce alert volume, then having no one to investigate the alerts it produces.",
+          "Not agreeing in advance which actions the MDR provider may take without approval.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are comparing providers, our guide on <a href=\"/blogs/how-to-choose-an-mdr-provider-uae\">how to choose an MDR provider</a> lists the questions to ask, and our <a href=\"/services/managed-detection-response\">managed detection and response service</a> page shows how we work.",
+      },
+    ],
+  },
+  {
+    slug: "what-are-managed-compliance-services",
+    title: "What Are Managed Compliance Services? A Practical Guide",
+    excerpt: "Managed compliance services keep you audit-ready all year instead of scrambling before each audit. Here is what they include, how they differ from a one-off consultant, and when they make sense.",
+    metaDescription: "What managed compliance services include for ISO 27001, SOC 2, PCI DSS, Cyber Essentials, NCA ECC and UAE frameworks, how they differ from consultants, costs and how to choose.",
+    publishedAt: "2026-12-12",
+    category: "Compliance",
+    relatedService: "compliance-grc",
+    tags: [
+      "managed compliance services",
+      "compliance as a service",
+      "managed GRC",
+      "ISO 27001 compliance",
+      "SOC 2 compliance",
+      "continuous compliance",
+    ],
+    readingTime: 7,
+    faqs: [
+      {
+        q: "What are managed compliance services?",
+        a: "Managed compliance services are an ongoing service in which a provider runs your security compliance program for you: maintaining policies, tracking controls, collecting evidence, managing risks and preparing for audits, so you stay ready all year rather than only before an audit.",
+      },
+      {
+        q: "How is managed compliance different from hiring a compliance consultant?",
+        a: "A consultant usually works on a project, such as getting you through a first ISO 27001 certification, and then leaves. A managed compliance provider stays on, running the program month after month, which matters because certifications like ISO 27001 and SOC 2 Type II require evidence that controls keep working over time.",
+      },
+      {
+        q: "Can a managed compliance provider certify us?",
+        a: "No. Certification and attestation must come from an independent party: an accredited certification body for ISO 27001, a licensed CPA firm for SOC 2, or an assessor for PCI DSS. A managed compliance provider prepares you and supports you through the audit, but should not also be your auditor.",
+      },
+      {
+        q: "Do compliance automation tools replace managed compliance services?",
+        a: "Not entirely. Tools such as compliance automation platforms collect evidence and track controls, which saves a lot of time. But someone still has to write sensible policies, run risk assessments, fix gaps and deal with auditors. Many companies use a tool plus a managed service.",
+      },
+      {
+        q: "Which frameworks can managed compliance cover?",
+        a: "Common ones include ISO 27001, SOC 2, PCI DSS, Cyber Essentials, NIST CSF and HIPAA, plus regional requirements such as Saudi Arabia's NCA controls, the UAE IA Regulation, Dubai ISR and data protection laws like GDPR, UAE PDPL and Saudi PDPL. Many controls overlap, so one program can cover several frameworks.",
+      },
+    ],
+    sources: [
+      {
+        title: "ISO/IEC 27001:2022 Information security management systems",
+        url: "https://www.iso.org/standard/27001",
+      },
+      {
+        title: "AICPA: SOC 2 reporting",
+        url: "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2",
+      },
+      {
+        title: "PCI Security Standards Council: PCI DSS",
+        url: "https://www.pcisecuritystandards.org/standards/pci-dss/",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Many companies treat compliance as a yearly event: a rush of policy writing, screenshots and spreadsheets in the weeks before an audit, followed by eleven months of drift. That approach is stressful, expensive and increasingly doesn't work, because frameworks like SOC 2 Type II and ISO 27001 surveillance audits look for evidence that controls work all year.",
+      },
+      {
+        type: "p",
+        text: "Managed compliance services replace that cycle with a program someone runs continuously. This guide explains what they include, how they differ from a consultant and when they are worth paying for.",
+      },
+      {
+        type: "h2",
+        text: "What managed compliance services include",
+      },
+      {
+        type: "p",
+        text: "The exact scope varies by provider, but a complete service usually covers:",
+      },
+      {
+        type: "table",
+        headers: ["Area", "What the provider does"],
+        rows: [
+          ["Gap assessment", "Compares your current controls with the framework and produces a prioritized plan"],
+          ["Policies and procedures", "Writes and maintains policies that match how your company actually works"],
+          ["Risk management", "Runs risk assessments and keeps the risk register current"],
+          ["Control monitoring", "Checks that controls keep working, such as access reviews, backups and patching"],
+          ["Evidence collection", "Gathers and organizes the evidence auditors will ask for, often with an automation tool"],
+          ["Vendor risk", "Assesses suppliers who handle your data"],
+          ["Security awareness", "Runs training and phishing simulations that frameworks require"],
+          ["Audit support", "Prepares you for the audit and handles auditor questions alongside you"],
+          ["Customer questionnaires", "Helps answer security questionnaires from enterprise customers"],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Managed compliance vs a consultant vs doing it yourself",
+      },
+      {
+        type: "table",
+        headers: ["", "Do it yourself", "Consultant", "Managed compliance"],
+        rows: [
+          ["How it works", "Your team runs everything", "Expert help for a project, then hand-over", "Ongoing program run with your team"],
+          ["Best for", "Companies with an experienced compliance lead", "A first certification with a strong internal owner afterwards", "Companies without dedicated compliance staff"],
+          ["Main risk", "Time taken from engineers and managers", "Drift after the consultant leaves", "Becoming dependent on the provider"],
+          ["Cost pattern", "Staff time plus tools", "Large project fee", "Predictable monthly fee"],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Frameworks it can cover",
+      },
+      {
+        type: "p",
+        text: "Most security frameworks share the same core controls: access management, asset inventory, logging, vulnerability management, incident response, backups and supplier management. A well-designed program builds these once and maps them to every framework you need.",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>ISO/IEC 27001:2022</strong>: the international standard for an information security management system, with 93 Annex A controls grouped into four themes.",
+          "<strong>SOC 2</strong>: an attestation report based on the AICPA Trust Services Criteria. A Type I report covers controls at a point in time, a Type II report covers how they operated over a period, often 3 to 12 months. See our <a href=\"/blogs/soc-2-compliance-checklist-for-startups\">SOC 2 checklist for startups</a>.",
+          "<strong>PCI DSS v4.0.1</strong>: required for companies that store, process or transmit payment card data.",
+          "<strong>Cyber Essentials</strong>: the UK government-backed scheme covering five basic technical controls.",
+          "<strong>Saudi Arabia</strong>: NCA controls such as ECC-2:2024, plus the Saudi PDPL. See our <a href=\"/blogs/nca-ecc-compliance-checklist-saudi-arabia\">NCA ECC checklist</a>.",
+          "<strong>UAE</strong>: the UAE IA Regulation, Dubai ISR, PDPL and the DIFC and ADGM data protection rules. See our <a href=\"/blogs/dubai-uae-cybersecurity-compliance-guide\">Dubai and UAE compliance guide</a>.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "When managed compliance makes sense",
+      },
+      {
+        type: "ul",
+        items: [
+          "Enterprise customers are asking for ISO 27001 or SOC 2 before they will sign.",
+          "You must keep a certification and nobody owns it full time.",
+          "You face several frameworks at once, for example SOC 2 for US customers and NCA controls for Saudi clients.",
+          "Security questionnaires are taking up your engineers' and sales team's time.",
+          "A previous audit produced findings that were never fully closed.",
+        ],
+      },
+      {
+        type: "p",
+        text: "It makes less sense if you already have an experienced compliance manager with time to run the program. In that case a tool plus occasional expert reviews may be enough.",
+      },
+      {
+        type: "h2",
+        text: "How to choose a provider",
+      },
+      {
+        type: "ol",
+        items: [
+          "<strong>Independence:</strong> the provider that prepares you should not also be your certification body or auditor.",
+          "<strong>Real security skills:</strong> compliance gaps often need technical fixes. Ask whether the provider can also help with cloud configuration, vulnerability management and incident response, or only paperwork.",
+          "<strong>Framework experience:</strong> ask how many clients they have taken through your framework, and for references.",
+          "<strong>Tooling:</strong> check whether they work with the compliance platform you use or want to use, and who owns the evidence if you leave.",
+          "<strong>Clear scope:</strong> confirm what is included each month, what counts as extra work and how audit days are handled.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Red flags",
+      },
+      {
+        type: "ul",
+        items: [
+          "Guaranteed certification or a guaranteed clean SOC 2 report.",
+          "Copy-paste policy templates that don't match how your company works.",
+          "No technical security expertise behind the compliance team.",
+          "Evidence stored only in the provider's systems with no export if you leave.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Compliance done well is a by-product of good security, not a separate paperwork exercise. If you want help building a program that does both, see our <a href=\"/services/compliance-grc\">compliance and GRC services</a>.",
+      },
+    ],
+  },
+  {
     slug: "dubai-uae-cybersecurity-compliance-guide",
     sources: [{"title": "UAE Government: Data protection laws", "url": "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws"}, {"title": "ADGM Office of Data Protection", "url": "https://www.adgm.com/operating-in-adgm/office-of-data-protection"}],
     title: "Dubai Cybersecurity Compliance: ISR, PDPL, DIFC & ADGM",
@@ -1760,7 +2336,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Agentic MDR promises AI agents that investigate and respond on their own. Here is what that means in practice, where autonomy is safe, where a person must decide, and what to ask a provider.",
     metaDescription: "What is agentic MDR? How AI agents work in a SOC, the roles they play, what is safe to automate, where humans decide, and what to ask a provider.",
     publishedAt: "2026-11-27",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-12",
     category: "Detection & Response",
     relatedService: "managed-detection-response",
     tags: [
@@ -2040,6 +2616,29 @@ export const blogPosts: BlogPost[] = [
           "Log every agent decision with its evidence, so reviewers can spot manipulation.",
           "Test the agents against injection attempts as part of normal quality checks.",
         ],
+      },
+      {
+        type: "h2",
+        text: "Agentic MDR vs AI SOC platforms",
+      },
+      {
+        type: "p",
+        text: "\"AI SOC\" usually means a software platform you run yourself, with AI agents that triage and investigate alerts for your own team. Agentic MDR is a service: the provider runs the agents and its analysts stay accountable for the outcome, around the clock.",
+      },
+      {
+        type: "table",
+        headers: ["", "Traditional MDR", "Agentic MDR", "AI SOC platform"],
+        rows: [
+          ["What you buy", "A service", "A service", "Software"],
+          ["Who investigates", "Provider analysts", "AI agents, checked by provider analysts", "AI agents, checked by your team"],
+          ["Who is accountable", "Provider", "Provider", "Your team"],
+          ["24/7 human coverage", "Included", "Included", "Only if you staff it"],
+          ["Best fit", "Companies without a security team", "Companies without a 24/7 security team that want faster response", "Companies with their own SOC that want to reduce alert workload"],
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are deciding whether to replace your MDR provider with an AI SOC platform, start with staffing: a platform makes a security team faster, but it does not replace having people on call. See <a href=\"/blogs/mdr-vs-edr-vs-xdr\">MDR vs EDR vs XDR</a> for how the underlying tools fit together.",
       },
       {
         type: "h2",
