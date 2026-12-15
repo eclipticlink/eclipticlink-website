@@ -32,6 +32,467 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "penetration-testing-cost-uae-saudi-arabia",
+    title: "Penetration Testing Cost in the UAE and Saudi Arabia: What Drives the Price",
+    excerpt: "Pentest quotes in Dubai and Riyadh can differ several times over for what looks like the same job. Here is what actually drives the price, typical pricing models, and how to compare quotes fairly.",
+    metaDescription: "How much does penetration testing cost in the UAE and Saudi Arabia? What drives pentest pricing, typical models, indicative UAE ranges, hidden costs and how to compare quotes.",
+    publishedAt: "2026-12-15",
+    category: "Penetration Testing",
+    relatedService: "penetration-testing",
+    relatedLocation: "uae",
+    tags: [
+      "penetration testing cost UAE",
+      "pentest price Dubai",
+      "VAPT cost UAE",
+      "penetration testing cost Saudi Arabia",
+      "pentest pricing",
+      "penetration testing quote",
+    ],
+    readingTime: 7,
+    faqs: [
+      {
+        q: "How much does a penetration test cost in the UAE?",
+        a: "It depends mainly on scope and depth. Published price guides from UAE providers mostly put a test of a single web application somewhere between about AED 15,000 and AED 55,000, rising with the number of user roles, API endpoints and compliance requirements. Larger engagements covering applications, APIs, cloud and internal networks cost considerably more. Treat any published figure as a rough benchmark and compare quotes on the same scope.",
+      },
+      {
+        q: "Why do pentest quotes vary so much?",
+        a: "Quotes differ mainly in tester-days and in how much of the work is manual. A cheap, fast quote is often mostly automated scanning, while a thorough test includes manual testing of business logic, authentication and attack chains. Differences in scope, retesting, reporting and tester seniority also matter.",
+      },
+      {
+        q: "Is a retest included in the price?",
+        a: "Not always. Some providers include one retest of fixed findings within a set period, others charge for it separately. Ask before you sign, because auditors and enterprise customers often want to see a report showing the findings were closed.",
+      },
+      {
+        q: "Is penetration testing more expensive in Saudi Arabia than in the UAE?",
+        a: "We have not seen reliable published price ranges for Saudi Arabia, so we would not quote a comparison. The same factors drive the price in both countries. In Saudi Arabia, scope can also be shaped by NCA controls, sector rules such as SAMA's framework, and requirements on where test data is handled, which can affect the cost.",
+      },
+      {
+        q: "How can we reduce the cost of a penetration test?",
+        a: "Scope tightly around the systems that matter most, provide test accounts and documentation up front, fix known issues from vulnerability scans before the test, and schedule testing when systems are stable. Combining several applications into one engagement can also lower the cost per application.",
+      },
+    ],
+    sources: [
+      {
+        title: "OWASP Web Security Testing Guide",
+        url: "https://owasp.org/www-project-web-security-testing-guide/",
+      },
+      {
+        title: "CREST: Accredited companies and testers",
+        url: "https://www.crest-approved.org/",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Ask three providers in Dubai or Riyadh to quote for a penetration test and the prices can easily differ several times over, for what looks like the same job. That is not always overcharging or undercutting. Usually the quotes describe different amounts of work.",
+      },
+      {
+        type: "p",
+        text: "This guide explains what drives penetration testing cost, the pricing models you will see, and how to compare quotes so you pay for the test you actually need.",
+      },
+      {
+        type: "blockquote",
+        text: "The price of a penetration test is mostly the price of skilled tester time. Anything that changes how many days a good tester needs changes the price.",
+      },
+      {
+        type: "h2",
+        text: "What drives the price",
+      },
+      {
+        type: "table",
+        headers: ["Factor", "Why it changes the cost"],
+        rows: [
+          ["Type of target", "Web apps, APIs, mobile apps, cloud accounts and internal networks each need different testing and time"],
+          ["Size and complexity", "More pages, API endpoints, user roles and integrations mean more to test"],
+          ["Authenticated testing", "Testing as logged-in users, and as each user role, takes far longer than testing from outside"],
+          ["Depth and manual effort", "Manual testing of business logic and attack chains costs more than scanning, and finds what scanners miss"],
+          ["Approach", "Black-box testing with no information takes longer than grey-box testing with documentation and accounts"],
+          ["Compliance requirements", "Tests for PCI DSS, ISO 27001, SOC 2, regulators or DESC-covered entities may need specific coverage, methods or reporting"],
+          ["Testing window", "Out-of-hours testing or tight production windows add cost"],
+          ["Retesting and reporting", "Retests, executive briefings and extra report formats may be included or charged separately"],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Common pricing models",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Fixed price per scope:</strong> the provider estimates tester-days from your scope and quotes a fixed fee. The most common model, and the easiest to budget.",
+          "<strong>Day rate:</strong> you pay for a set number of tester-days. Transparent, but make sure the number of days fits the scope.",
+          "<strong>Annual programs:</strong> several tests a year, sometimes combined with continuous scanning, at a lower cost per test.",
+          "<strong>Penetration testing as a service (PTaaS):</strong> a subscription with a platform for findings and on-demand tests. Check how much manual testing is really included.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Indicative costs in the UAE",
+      },
+      {
+        type: "p",
+        text: "There is no official price list. Published price guides from UAE providers mostly put a test of a single web application somewhere between about <strong>AED 15,000 and AED 55,000</strong>, with tests covering several user roles at the higher end and combined application, API and cloud engagements costing considerably more. These figures come from providers' own marketing, so treat them as rough benchmarks rather than market rates.",
+      },
+      {
+        type: "p",
+        text: "For Saudi Arabia we have not found reliable published ranges, so we won't quote one. The same factors apply, and scope can also be shaped by NCA controls, sector requirements such as SAMA's Cyber Security Framework, and rules on where test data may be handled.",
+      },
+      {
+        type: "h2",
+        text: "Why the cheapest quote can cost more",
+      },
+      {
+        type: "p",
+        text: "A very low quote for a complex application usually means fewer tester-days and more automated scanning. That can leave the real risks, such as one customer seeing another customer's data, untested. It can also produce a report that enterprise customers and auditors won't accept, so you end up paying for a second test. Our guide on <a href=\"/blogs/penetration-testing-vs-vulnerability-scanning\">penetration testing vs vulnerability scanning</a> explains the difference.",
+      },
+      {
+        type: "h2",
+        text: "Hidden costs to ask about",
+      },
+      {
+        type: "ul",
+        items: [
+          "Retesting after you fix findings.",
+          "Additional user roles, environments or API versions discovered during the test.",
+          "Out-of-hours testing.",
+          "Extra report versions, such as a letter of attestation for customers.",
+          "Travel or on-site work for internal network tests.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How to get comparable quotes",
+      },
+      {
+        type: "p",
+        text: "Send every provider the same scoping information, then compare on the same basis:",
+      },
+      {
+        type: "ol",
+        items: [
+          "List the targets: application URLs, number of API endpoints, mobile apps, cloud accounts and network ranges.",
+          "State the number of user roles to test and whether you will provide test accounts.",
+          "Say which standards or customers the test must satisfy.",
+          "Ask each provider for the number of tester-days and how many are manual testing.",
+          "Ask whether a retest is included, and within what period.",
+          "Ask for a redacted sample report.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Comparing tester-days and sample reports tells you far more than comparing totals. For the full checklist, see <a href=\"/blogs/how-to-choose-a-penetration-testing-company-uae\">how to choose a penetration testing company in the UAE</a>, or ask us for a scoped quote for <a href=\"/locations/uae/penetration-testing\">penetration testing in the UAE</a> or <a href=\"/locations/saudi-arabia/penetration-testing\">in Saudi Arabia</a>.",
+      },
+    ],
+  },
+  {
+    slug: "incident-response-retainer-uae",
+    title: "Incident Response Retainers in the UAE: What They Cover and How to Choose",
+    excerpt: "An incident response retainer means expert help is already contracted before an attack. Here is what a retainer in the UAE should cover, the common models, and the questions to ask.",
+    metaDescription: "What an incident response retainer covers in the UAE: response times, retainer models, forensics, regulator reporting, what to ask providers and how to make the retainer useful before a breach.",
+    publishedAt: "2026-12-15",
+    category: "Incident Response",
+    relatedService: "incident-response",
+    alsoRelated: ["managed-detection-response"],
+    relatedLocation: "uae",
+    tags: [
+      "incident response retainer UAE",
+      "IR retainer Dubai",
+      "DFIR retainer",
+      "cyber incident response UAE",
+      "ransomware response Dubai",
+      "digital forensics UAE",
+    ],
+    readingTime: 7,
+    faqs: [
+      {
+        q: "What is an incident response retainer?",
+        a: "An incident response retainer is a contract that puts an incident response team on standby for your company. Terms, rates and access are agreed in advance, so when an incident happens the team can start within an agreed time instead of you searching for help and negotiating contracts during a crisis.",
+      },
+      {
+        q: "Do UAE companies have to report cyber incidents?",
+        a: "It depends on the company. The UAE has a national Cyber Incident Response Framework, and aeCERT accepts incident reports, but the duty to report, who you report to and the deadline usually come from the rules that apply to you: a sector regulator, a free zone such as DIFC or ADGM, data protection law, or your contracts. ADGM's data protection rules, for example, require notifying the regulator of certain breaches within 72 hours where feasible.",
+      },
+      {
+        q: "Do we need a retainer if we already have MDR?",
+        a: "Often yes. MDR detects and contains threats on the systems it monitors, but a major incident can need forensic investigation, legal and regulatory support, negotiation with stakeholders and recovery work beyond the MDR scope. Check what your MDR contract includes before deciding.",
+      },
+      {
+        q: "What happens to unused retainer hours?",
+        a: "It depends on the contract. Some providers let unused hours expire, others allow them to be used for proactive work such as tabletop exercises, incident response plan reviews or compromise assessments. Ask for this flexibility, because it turns an insurance-style cost into useful preparation.",
+      },
+      {
+        q: "Does cyber insurance replace an incident response retainer?",
+        a: "No, but they work together. Many cyber insurance policies have a panel of approved response firms. Check whether your preferred provider is on your insurer's panel, or whether the insurer will accept them, before an incident happens.",
+      },
+    ],
+    sources: [
+      {
+        title: "UAE Cyber Incident Response Framework (u.ae)",
+        url: "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/Cypersecurity/Cyber-Incident-Response-Framework",
+      },
+      {
+        title: "NIST SP 800-61 Rev. 3: Incident Response Recommendations",
+        url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      },
+      {
+        title: "Dubai Electronic Security Center (DESC)",
+        url: "https://www.desc.gov.ae/",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "The worst time to find an incident response firm is during an incident. While ransomware spreads, you are searching for providers, checking their credentials, negotiating rates and waiting for contracts to be signed. An incident response (IR) retainer removes those delays by agreeing everything in advance.",
+      },
+      {
+        type: "p",
+        text: "This guide explains what an IR retainer in the UAE should cover, the common models and how to choose a provider.",
+      },
+      {
+        type: "blockquote",
+        text: "A retainer doesn't prevent an attack. It decides whether your first hours are spent fighting the attacker or looking for help.",
+      },
+      {
+        type: "h2",
+        text: "What a retainer should cover",
+      },
+      {
+        type: "table",
+        headers: ["Area", "What to expect"],
+        rows: [
+          ["Guaranteed response time", "A contracted time for a responder to engage remotely, and a separate one for on-site support if needed"],
+          ["Triage and containment", "Help stopping the attack: isolating systems, resetting credentials, blocking attacker access"],
+          ["Forensic investigation", "Finding out how the attacker got in, what they accessed and whether they are still present"],
+          ["Recovery support", "Safe restoration of systems and confirmation the attacker has been removed"],
+          ["Regulatory and legal support", "Evidence and timelines that help you meet reporting duties and support legal advice"],
+          ["Communications support", "Input for messages to leadership, customers and partners"],
+          ["Final report", "A clear report with root cause, timeline, impact and lessons learned"],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Common retainer models",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Prepaid hours:</strong> you buy a block of hours at an agreed rate. Check whether unused hours can be used for proactive work.",
+          "<strong>Zero-dollar or low-fee retainer:</strong> terms and rates are agreed in advance and you pay only when you need help. Cheaper, but response-time guarantees are often weaker.",
+          "<strong>Retainer with proactive services:</strong> hours can be used for tabletop exercises, plan reviews, compromise assessments or threat hunting when there is no incident.",
+          "<strong>Combined with MDR:</strong> some managed detection and response services include incident response hours. See <a href=\"/blogs/how-to-choose-an-mdr-provider-uae\">how to choose an MDR provider in the UAE</a>.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Reporting duties in the UAE",
+      },
+      {
+        type: "p",
+        text: "There is no single deadline that applies to every UAE company. The UAE Cyber Security Council's Cyber Incident Response Framework sets out how significant incidents are handled nationally, and aeCERT accepts incident reports. Whether you must report, to whom and how fast usually depends on the rules that apply to you:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Your sector regulator, for example for banks, insurers, healthcare or telecoms.",
+          "Your free zone: ADGM's data protection rules require notifying the regulator of certain personal data breaches within 72 hours where feasible, and the DIFC has its own breach notification rules.",
+          "Dubai government and critical entities, which follow DESC requirements.",
+          "Federal data protection law and your contracts with customers and partners.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A good retainer provider understands these duties and gives you evidence and timelines fast enough to meet them. Our <a href=\"/blogs/dubai-uae-cybersecurity-compliance-guide\">Dubai and UAE compliance guide</a> explains which rules apply to which companies.",
+      },
+      {
+        type: "h2",
+        text: "Questions to ask a provider",
+      },
+      {
+        type: "ol",
+        items: [
+          "What response time is guaranteed in the contract, remotely and on-site?",
+          "Who will actually respond, and what experience and certifications do they have?",
+          "Can you respond in UAE working hours, at weekends and on public holidays?",
+          "What tools do you need on our systems, and can they be deployed before an incident?",
+          "Can unused hours be used for tabletop exercises, plan reviews or compromise assessments?",
+          "Are you on our cyber insurer's panel, or will the insurer accept you?",
+          "How do you handle evidence, and where will our data be stored?",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Make the retainer work before you need it",
+      },
+      {
+        type: "p",
+        text: "A retainer is most useful when the groundwork is already done:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Run an onboarding session so the provider knows your systems, key contacts and critical services.",
+          "Pre-deploy forensic or EDR tools if the provider needs them.",
+          "Agree who in your company can call in the provider and approve actions.",
+          "Keep an up-to-date contact list, including your insurer, legal advisers and regulators.",
+          "Run at least one tabletop exercise a year with the provider.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our guide to <a href=\"/blogs/incident-response-plan-first-24-hours\">the first 24 hours of an incident</a> covers what to do when an attack starts. To set up a retainer, see our <a href=\"/services/incident-response/dfir-retainer\">DFIR retainer service</a>.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-iso-27001-certified-dubai",
+    title: "How to Get ISO 27001 Certified in Dubai: Steps, Timeline and Cost Drivers",
+    excerpt: "ISO 27001 certification is increasingly what UAE enterprise and government clients ask for. Here is the process step by step, how long it usually takes, what drives the cost and how to choose a certification body.",
+    metaDescription: "How to get ISO 27001 certified in Dubai and the UAE: the ISO 27001:2022 process step by step, Stage 1 and Stage 2 audits, timelines, cost drivers and choosing an accredited certification body.",
+    publishedAt: "2026-12-15",
+    category: "Compliance",
+    relatedService: "compliance-grc",
+    relatedLocation: "uae",
+    tags: [
+      "ISO 27001 certification Dubai",
+      "ISO 27001 UAE",
+      "how to get ISO 27001 certified",
+      "ISO 27001 cost UAE",
+      "ISO 27001:2022",
+      "ISMS",
+    ],
+    readingTime: 8,
+    faqs: [
+      {
+        q: "How long does ISO 27001 certification take?",
+        a: "It depends on your size and how mature your security already is. A small or mid-sized company with some controls in place often needs several months to build and run its information security management system before the certification audit. Companies starting from scratch, or with complex environments, usually need longer.",
+      },
+      {
+        q: "Who issues ISO 27001 certificates in the UAE?",
+        a: "Independent certification bodies issue them after an audit. Choose a body accredited for ISO 27001 certification by a recognized accreditation body, such as the UAE's Emirates International Accreditation Centre (EIAC) or another member of the International Accreditation Forum (IAF), and check its accreditation and scope yourself.",
+      },
+      {
+        q: "Which version of ISO 27001 should we certify to?",
+        a: "ISO/IEC 27001:2022. The transition period for certificates under the older 2013 version ended on 31 October 2025, so new certifications use the 2022 version.",
+      },
+      {
+        q: "How long is an ISO 27001 certificate valid?",
+        a: "Certificates run on a three-year cycle. The certification body carries out surveillance audits in the intervening years and a recertification audit before the three years end.",
+      },
+      {
+        q: "Can the same company help us prepare and certify us?",
+        a: "No. Certification bodies must stay independent, so they cannot certify a management system they helped you build. Use a consultant or managed compliance provider for preparation and a separate accredited certification body for the audit.",
+      },
+    ],
+    sources: [
+      {
+        title: "Emirates International Accreditation Centre (EIAC)",
+        url: "https://www.eiac.gov.ae/",
+      },
+      {
+        title: "International Accreditation Forum (IAF)",
+        url: "https://iaf.nu/",
+      },
+      {
+        title: "ISO/IEC 27001:2022 Information security management systems",
+        url: "https://www.iso.org/standard/27001",
+      },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "In the UAE, ISO 27001 has become a common entry requirement. Banks, government entities and large enterprises increasingly ask suppliers for it, and it is often the quickest way to answer long security questionnaires. Getting certified is less mysterious than it looks, but it does take planning.",
+      },
+      {
+        type: "p",
+        text: "This guide covers the process step by step, typical timelines, what drives the cost, and how to choose a certification body.",
+      },
+      {
+        type: "h2",
+        text: "What ISO 27001 certification actually is",
+      },
+      {
+        type: "p",
+        text: "ISO/IEC 27001:2022 is the international standard for an information security management system (ISMS): the policies, risk management and controls a company uses to protect information. Certification means an independent, accredited certification body has audited your ISMS and confirmed it meets the standard.",
+      },
+      {
+        type: "p",
+        text: "The standard has two parts: mandatory management clauses (4 to 10) covering scope, leadership, risk assessment, operation, monitoring and improvement, and Annex A, a list of 93 controls grouped into four themes: organizational, people, physical and technological. You choose which controls apply based on your risks and record the decision in a Statement of Applicability.",
+      },
+      {
+        type: "h2",
+        text: "The process step by step",
+      },
+      {
+        type: "ol",
+        items: [
+          "<strong>Define the scope.</strong> Decide which parts of the business, locations, systems and services the ISMS covers. A clear, sensible scope keeps the project manageable.",
+          "<strong>Run a gap assessment.</strong> Compare what you already do with the standard to see how much work is needed.",
+          "<strong>Assess and treat risks.</strong> Identify risks to your information, decide how to treat them and produce a risk treatment plan.",
+          "<strong>Write the Statement of Applicability.</strong> List the Annex A controls, which apply, which don't and why.",
+          "<strong>Implement controls and policies.</strong> Put the controls in place, such as access management, logging, backups, supplier security and awareness training, and write the policies that support them.",
+          "<strong>Operate the ISMS.</strong> Run it for a period so there is evidence it works: risk reviews, access reviews, training records, incident handling.",
+          "<strong>Internal audit and management review.</strong> Both are mandatory before certification. They check the ISMS works and that leadership is involved.",
+          "<strong>Stage 1 audit.</strong> The certification body reviews your documentation and readiness.",
+          "<strong>Stage 2 audit.</strong> The certification body tests whether the ISMS and controls work in practice. If there are major nonconformities, you fix them before the certificate is issued.",
+          "<strong>Surveillance and recertification.</strong> Surveillance audits follow in the next years, with recertification at the end of the three-year cycle.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How long it takes",
+      },
+      {
+        type: "p",
+        text: "Timelines depend mostly on how much is already in place. A small or mid-sized company with reasonable security practices often needs several months to prepare and build up evidence before the Stage 2 audit. Companies starting from scratch, with many locations or with complex technology, usually need longer. Be wary of anyone promising certification in a few weeks: the auditor will want to see controls operating, not only written down.",
+      },
+      {
+        type: "h2",
+        text: "What drives the cost",
+      },
+      {
+        type: "table",
+        headers: ["Cost", "What drives it"],
+        rows: [
+          ["Certification body audit fees", "Audit days, which depend mainly on the number of people in scope, the number of sites and complexity"],
+          ["Preparation support", "How much help you need from consultants or a managed compliance provider"],
+          ["Technical fixes", "Closing gaps such as missing logging, backups, access controls or endpoint protection"],
+          ["Tools", "Optional compliance platforms for tracking controls and collecting evidence"],
+          ["Internal time", "Staff time for workshops, evidence collection, training and audits"],
+          ["Ongoing costs", "Surveillance audits, internal audits and keeping the ISMS running every year"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The biggest cost surprise is usually technical. Policies are quick to write, but missing controls such as central logging or reliable backups take time and money to fix.",
+      },
+      {
+        type: "h2",
+        text: "Choosing a certification body",
+      },
+      {
+        type: "ul",
+        items: [
+          "<strong>Accreditation:</strong> choose a body accredited for ISO 27001 by a recognized accreditation body, such as the UAE's EIAC or another IAF member. Check the accreditation and its scope yourself.",
+          "<strong>Recognition by your clients:</strong> ask key customers whether they prefer particular certification bodies.",
+          "<strong>Auditor experience:</strong> ask whether auditors understand your sector and technology, such as cloud-native or SaaS businesses.",
+          "<strong>Independence:</strong> the body that certifies you must not be the one that helped you prepare.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "ISO 27001 and other UAE requirements",
+      },
+      {
+        type: "p",
+        text: "ISO 27001 overlaps heavily with UAE frameworks such as the UAE IA Regulation and the Dubai ISR, and with data protection laws such as the PDPL and the DIFC and ADGM rules. Building the ISMS with those requirements in mind avoids doing the same work twice. See our <a href=\"/blogs/dubai-uae-cybersecurity-compliance-guide\">Dubai and UAE compliance guide</a> and our guide to <a href=\"/blogs/what-are-managed-compliance-services\">managed compliance services</a>.",
+      },
+      {
+        type: "p",
+        text: "If you want help preparing, see our <a href=\"/locations/uae/iso-27001-certification\">ISO 27001 certification support in the UAE</a>.",
+      },
+    ],
+  },
+  {
     slug: "how-to-choose-an-mdr-provider-uae",
     title: "How to Choose an MDR Provider in Dubai and the UAE",
     excerpt: "Most managed detection and response providers in the UAE promise 24/7 monitoring. Here is how to tell which ones will actually stop an attack, and the questions to ask before you sign.",
