@@ -798,7 +798,7 @@ export const regionPages: RegionPage[] = [
         a: "Book a free 30-minute assessment. We'll look at where you stand, which criteria your customers need, and outline a prioritized plan to audit-ready.",
       },
     ],
-    guides: ["soc-2-compliance-checklist-for-startups", "penetration-testing-vs-vulnerability-scanning"],
+    guides: ["soc-2-type-1-vs-type-2", "soc-2-compliance-checklist-for-startups", "penetration-testing-vs-vulnerability-scanning"],
     keywords: [
       "SOC 2 for startups",
       "SOC 2 readiness",
@@ -1442,7 +1442,7 @@ export const regionPages: RegionPage[] = [
         a: "Book a free 30-minute assessment. We'll look at your setup and tell you what stands between you and certification.",
       },
     ],
-    guides: ["penetration-testing-vs-vulnerability-scanning"],
+    guides: ["cyber-essentials-vs-cyber-essentials-plus", "penetration-testing-vs-vulnerability-scanning"],
     keywords: [
       "Cyber Essentials readiness",
       "Cyber Essentials Plus",
@@ -2225,6 +2225,7 @@ export const regionPages: RegionPage[] = [
       },
     ],
     guides: [
+      "saudi-pdpl-compliance-guide",
       "nca-ecc-compliance-checklist-saudi-arabia",
       "third-party-risk-management-guide",
     ],
